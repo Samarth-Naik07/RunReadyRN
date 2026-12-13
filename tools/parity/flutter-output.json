@@ -1,0 +1,7238 @@
+{
+ "hours": [
+  {
+   "time": "2026-09-30T00:00",
+   "score": 14.674999999999992,
+   "rounded": 15,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (38°C) and rain chance (82%).",
+   "factors": [
+    {
+     "value": "38°C",
+     "points": 4.024999999999995,
+     "pointsRounded": 4,
+     "maxPoints": 35
+    },
+    {
+     "value": "82%",
+     "points": 5.3999999999999995,
+     "pointsRounded": 5,
+     "maxPoints": 30
+    },
+    {
+     "value": "49 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.24999999999999858,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "45%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T01:00",
+   "score": 62.02499999999999,
+   "rounded": 62,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (30°C) and rain chance (51%).",
+   "factors": [
+    {
+     "value": "30°C",
+     "points": 17.324999999999992,
+     "pointsRounded": 17,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T02:00",
+   "score": 60.175,
+   "rounded": 60,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (44 km/h) and rain chance (44%).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "44%",
+     "points": 16.8,
+     "pointsRounded": 17,
+     "maxPoints": 30
+    },
+    {
+     "value": "44 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 5.875,
+     "pointsRounded": 6,
+     "maxPoints": 10
+    },
+    {
+     "value": "80%",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T03:00",
+   "score": 53.724999999999994,
+   "rounded": 54,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-4°C) and rain chance (51%).",
+   "factors": [
+    {
+     "value": "-4°C",
+     "points": 10.149999999999999,
+     "pointsRounded": 10,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "6 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 3.8749999999999996,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "58%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T04:00",
+   "score": 70.525,
+   "rounded": 71,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the UV index (11) and rain chance (26%).",
+   "factors": [
+    {
+     "value": "8°C",
+     "points": 30.800000000000004,
+     "pointsRounded": 31,
+     "maxPoints": 35
+    },
+    {
+     "value": "26%",
+     "points": 22.2,
+     "pointsRounded": 22,
+     "maxPoints": 30
+    },
+    {
+     "value": "17 km/h",
+     "points": 15.4,
+     "pointsRounded": 15,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "83%",
+     "points": 2.1250000000000004,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T05:00",
+   "score": 60.65,
+   "rounded": 61,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (46 km/h) and UV index (10).",
+   "factors": [
+    {
+     "value": "18°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "22%",
+     "points": 23.4,
+     "pointsRounded": 23,
+     "maxPoints": 30
+    },
+    {
+     "value": "46 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "83%",
+     "points": 2.1250000000000004,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T06:00",
+   "score": 29.75,
+   "rounded": 30,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (-11°C) and rain chance (85%).",
+   "factors": [
+    {
+     "value": "-11°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "85%",
+     "points": 4.5,
+     "pointsRounded": 5,
+     "maxPoints": 30
+    },
+    {
+     "value": "3 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.24999999999999858,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "51%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T07:00",
+   "score": 52.675,
+   "rounded": 53,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (100%) and feels-like temperature (5°C).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.075,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.6,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T08:00",
+   "score": 57.900000000000006,
+   "rounded": 58,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (58%) and feels-like temperature (28°C).",
+   "factors": [
+    {
+     "value": "28°C",
+     "points": 20.3,
+     "pointsRounded": 20,
+     "maxPoints": 35
+    },
+    {
+     "value": "58%",
+     "points": 12.600000000000001,
+     "pointsRounded": 13,
+     "maxPoints": 30
+    },
+    {
+     "value": "3 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "42%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T09:00",
+   "score": 65.64166666666667,
+   "rounded": 66,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (50%) and wind (22 km/h).",
+   "factors": [
+    {
+     "value": "15°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "22 km/h",
+     "points": 12.266666666666666,
+     "pointsRounded": 12,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.75,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "95%",
+     "points": 0.625,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T10:00",
+   "score": 53.391666666666666,
+   "rounded": 53,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (92%) and UV index (10).",
+   "factors": [
+    {
+     "value": "20°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "92%",
+     "points": 2.4,
+     "pointsRounded": 2,
+     "maxPoints": 30
+    },
+    {
+     "value": "24 km/h",
+     "points": 10.866666666666667,
+     "pointsRounded": 11,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "57%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T11:00",
+   "score": 58.0,
+   "rounded": 58,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (55 km/h) and rain chance (50%).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 28.0,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "55 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "0",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T12:00",
+   "score": 49.625,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-11°C) and wind (22 km/h).",
+   "factors": [
+    {
+     "value": "-11°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "22 km/h",
+     "points": 11.8,
+     "pointsRounded": 12,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "67%",
+     "points": 4.125,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T13:00",
+   "score": 55.68333333333334,
+   "rounded": 56,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (40°C) and wind (18 km/h).",
+   "factors": [
+    {
+     "value": "40°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "2%",
+     "points": 29.4,
+     "pointsRounded": 29,
+     "maxPoints": 30
+    },
+    {
+     "value": "18 km/h",
+     "points": 14.533333333333335,
+     "pointsRounded": 15,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 9.5,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "82%",
+     "points": 2.2499999999999996,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T14:00",
+   "score": 73.3,
+   "rounded": 73,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (3°C) and UV index (7).",
+   "factors": [
+    {
+     "value": "3°C",
+     "points": 22.924999999999997,
+     "pointsRounded": 23,
+     "maxPoints": 35
+    },
+    {
+     "value": "15%",
+     "points": 25.5,
+     "pointsRounded": 26,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 4.125,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "94%",
+     "points": 0.75,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T15:00",
+   "score": 46.34166666666666,
+   "rounded": 46,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (98%) and feels-like temperature (-2°C).",
+   "factors": [
+    {
+     "value": "-2°C",
+     "points": 14.524999999999999,
+     "pointsRounded": 15,
+     "maxPoints": 35
+    },
+    {
+     "value": "98%",
+     "points": 0.6,
+     "pointsRounded": 1,
+     "maxPoints": 30
+    },
+    {
+     "value": "14 km/h",
+     "points": 17.466666666666665,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.75,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "44%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T16:00",
+   "score": 30.325,
+   "rounded": 30,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (100%) and wind (55 km/h).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 27.825,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "55 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "80%",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T17:00",
+   "score": 58.45,
+   "rounded": 58,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (40 km/h) and feels-like temperature (5°C).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.25,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T18:00",
+   "score": 54.474999999999994,
+   "rounded": 54,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (44 km/h) and feels-like temperature (26°C).",
+   "factors": [
+    {
+     "value": "26°C",
+     "points": 24.15,
+     "pointsRounded": 24,
+     "maxPoints": 35
+    },
+    {
+     "value": "26%",
+     "points": 22.2,
+     "pointsRounded": 22,
+     "maxPoints": 30
+    },
+    {
+     "value": "44 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 7.25,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "93%",
+     "points": 0.875,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T19:00",
+   "score": 86.2,
+   "rounded": 86,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the UV index (8) and rain chance (21%).",
+   "factors": [
+    {
+     "value": "14°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "6 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "57%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T20:00",
+   "score": 64.1,
+   "rounded": 64,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the UV index (11) and rain chance (32%).",
+   "factors": [
+    {
+     "value": "22°C",
+     "points": 30.799999999999997,
+     "pointsRounded": 31,
+     "maxPoints": 35
+    },
+    {
+     "value": "32%",
+     "points": 20.4,
+     "pointsRounded": 20,
+     "maxPoints": 30
+    },
+    {
+     "value": "23 km/h",
+     "points": 11.400000000000002,
+     "pointsRounded": 11,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "88%",
+     "points": 1.5,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T21:00",
+   "score": 66.05833333333334,
+   "rounded": 66,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (28°C) and wind (26 km/h).",
+   "factors": [
+    {
+     "value": "28°C",
+     "points": 20.3,
+     "pointsRounded": 20,
+     "maxPoints": 35
+    },
+    {
+     "value": "4%",
+     "points": 28.799999999999997,
+     "pointsRounded": 29,
+     "maxPoints": 30
+    },
+    {
+     "value": "26 km/h",
+     "points": 9.333333333333334,
+     "pointsRounded": 9,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.625,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "35%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T22:00",
+   "score": 62.804166666666674,
+   "rounded": 63,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (51%) and feels-like temperature (5°C).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.25,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0625,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-09-30T23:00",
+   "score": 39.775,
+   "rounded": 40,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (69%) and wind (48 km/h).",
+   "factors": [
+    {
+     "value": "26°C",
+     "points": 23.974999999999998,
+     "pointsRounded": 24,
+     "maxPoints": 35
+    },
+    {
+     "value": "69%",
+     "points": 9.299999999999999,
+     "pointsRounded": 9,
+     "maxPoints": 30
+    },
+    {
+     "value": "48 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 4.875000000000001,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "87%",
+     "points": 1.625,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T00:00",
+   "score": 54.475,
+   "rounded": 54,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (85%) and wind (35 km/h).",
+   "factors": [
+    {
+     "value": "11°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "85%",
+     "points": 4.5,
+     "pointsRounded": 5,
+     "maxPoints": 30
+    },
+    {
+     "value": "35 km/h",
+     "points": 3.6,
+     "pointsRounded": 4,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 9.75,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "87%",
+     "points": 1.625,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T01:00",
+   "score": 28.64166666666667,
+   "rounded": 29,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (40°C) and wind (40 km/h).",
+   "factors": [
+    {
+     "value": "40°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.06666666666666857,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T02:00",
+   "score": 62.89999999999999,
+   "rounded": 63,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (42 km/h) and rain chance (51%).",
+   "factors": [
+    {
+     "value": "9°C",
+     "points": 33.949999999999996,
+     "pointsRounded": 34,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "42 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "66%",
+     "points": 4.25,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T03:00",
+   "score": 39.983333333333334,
+   "rounded": 40,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (88%) and feels-like temperature (33°C).",
+   "factors": [
+    {
+     "value": "33°C",
+     "points": 12.25,
+     "pointsRounded": 12,
+     "maxPoints": 35
+    },
+    {
+     "value": "88%",
+     "points": 3.5999999999999996,
+     "pointsRounded": 4,
+     "maxPoints": 30
+    },
+    {
+     "value": "26 km/h",
+     "points": 9.133333333333333,
+     "pointsRounded": 9,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "42%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T04:00",
+   "score": 28.64166666666667,
+   "rounded": 29,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (40°C) and wind (40 km/h).",
+   "factors": [
+    {
+     "value": "40°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.06666666666666857,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T05:00",
+   "score": 59.075,
+   "rounded": 59,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (66%) and feels-like temperature (0°C).",
+   "factors": [
+    {
+     "value": "0°C",
+     "points": 17.5,
+     "pointsRounded": 18,
+     "maxPoints": 35
+    },
+    {
+     "value": "66%",
+     "points": 10.2,
+     "pointsRounded": 10,
+     "maxPoints": 30
+    },
+    {
+     "value": "4 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "89%",
+     "points": 1.375,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T06:00",
+   "score": 42.79166666666667,
+   "rounded": 43,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-4°C) and rain chance (82%).",
+   "factors": [
+    {
+     "value": "-4°C",
+     "points": 10.325000000000001,
+     "pointsRounded": 10,
+     "maxPoints": 35
+    },
+    {
+     "value": "82%",
+     "points": 5.3999999999999995,
+     "pointsRounded": 5,
+     "maxPoints": 30
+    },
+    {
+     "value": "14 km/h",
+     "points": 17.066666666666666,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T07:00",
+   "score": 40.3,
+   "rounded": 40,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (49 km/h) and rain chance (50%).",
+   "factors": [
+    {
+     "value": "2°C",
+     "points": 20.299999999999997,
+     "pointsRounded": 20,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "49 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "49%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T08:00",
+   "score": 52.4,
+   "rounded": 52,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (89%) and wind (33 km/h).",
+   "factors": [
+    {
+     "value": "15°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "89%",
+     "points": 3.3,
+     "pointsRounded": 3,
+     "maxPoints": 30
+    },
+    {
+     "value": "33 km/h",
+     "points": 4.6000000000000005,
+     "pointsRounded": 5,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 6.25,
+     "pointsRounded": 6,
+     "maxPoints": 10
+    },
+    {
+     "value": "74%",
+     "points": 3.25,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T09:00",
+   "score": 26.641666666666666,
+   "rounded": 27,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (41°C) and rain chance (86%).",
+   "factors": [
+    {
+     "value": "41°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "86%",
+     "points": 4.2,
+     "pointsRounded": 4,
+     "maxPoints": 30
+    },
+    {
+     "value": "14 km/h",
+     "points": 17.066666666666666,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.37500000000000144,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "47%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T10:00",
+   "score": 73.46666666666667,
+   "rounded": 73,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (40 km/h) and rain chance (21%).",
+   "factors": [
+    {
+     "value": "10°C",
+     "points": 34.824999999999996,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.06666666666666857,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T11:00",
+   "score": 46.974999999999994,
+   "rounded": 47,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-4°C) and wind (39 km/h).",
+   "factors": [
+    {
+     "value": "-4°C",
+     "points": 11.024999999999999,
+     "pointsRounded": 11,
+     "maxPoints": 35
+    },
+    {
+     "value": "18%",
+     "points": 24.599999999999998,
+     "pointsRounded": 25,
+     "maxPoints": 30
+    },
+    {
+     "value": "39 km/h",
+     "points": 0.5999999999999972,
+     "pointsRounded": 1,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 5.75,
+     "pointsRounded": 6,
+     "maxPoints": 10
+    },
+    {
+     "value": "32%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T12:00",
+   "score": 42.25833333333333,
+   "rounded": 42,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (38 km/h) and feels-like temperature (1°C).",
+   "factors": [
+    {
+     "value": "1°C",
+     "points": 19.599999999999998,
+     "pointsRounded": 20,
+     "maxPoints": 35
+    },
+    {
+     "value": "36%",
+     "points": 19.2,
+     "pointsRounded": 19,
+     "maxPoints": 30
+    },
+    {
+     "value": "38 km/h",
+     "points": 1.3333333333333344,
+     "pointsRounded": 1,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.0,
+     "pointsRounded": 2,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T13:00",
+   "score": 72.14999999999999,
+   "rounded": 72,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (51%) and UV index (8).",
+   "factors": [
+    {
+     "value": "10°C",
+     "points": 34.824999999999996,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T14:00",
+   "score": 51.575,
+   "rounded": 52,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-3°C) and wind (41 km/h).",
+   "factors": [
+    {
+     "value": "-3°C",
+     "points": 12.95,
+     "pointsRounded": 13,
+     "maxPoints": 35
+    },
+    {
+     "value": "5%",
+     "points": 28.5,
+     "pointsRounded": 29,
+     "maxPoints": 30
+    },
+    {
+     "value": "41 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T15:00",
+   "score": 56.6875,
+   "rounded": 57,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-1°C) and rain chance (50%).",
+   "factors": [
+    {
+     "value": "-1°C",
+     "points": 16.625,
+     "pointsRounded": 17,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0625,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T16:00",
+   "score": 64.94166666666666,
+   "rounded": 65,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (40 km/h) and rain chance (50%).",
+   "factors": [
+    {
+     "value": "20°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.06666666666666857,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "0",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T17:00",
+   "score": 88.55,
+   "rounded": 89,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (24%) and wind (16 km/h).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "24%",
+     "points": 22.8,
+     "pointsRounded": 23,
+     "maxPoints": 30
+    },
+    {
+     "value": "16 km/h",
+     "points": 16.0,
+     "pointsRounded": 16,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 9.75,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "45%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T18:00",
+   "score": 76.6,
+   "rounded": 77,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (73%).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "73%",
+     "points": 8.1,
+     "pointsRounded": 8,
+     "maxPoints": 30
+    },
+    {
+     "value": "7 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.875,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "63%",
+     "points": 4.625,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T19:00",
+   "score": 68.06666666666666,
+   "rounded": 68,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (3°C) and rain chance (26%).",
+   "factors": [
+    {
+     "value": "3°C",
+     "points": 22.4,
+     "pointsRounded": 22,
+     "maxPoints": 35
+    },
+    {
+     "value": "26%",
+     "points": 22.2,
+     "pointsRounded": 22,
+     "maxPoints": 30
+    },
+    {
+     "value": "11 km/h",
+     "points": 19.46666666666667,
+     "pointsRounded": 19,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "88%",
+     "points": 1.5,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T20:00",
+   "score": 46.65,
+   "rounded": 47,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (97%) and wind (47 km/h).",
+   "factors": [
+    {
+     "value": "13°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "97%",
+     "points": 0.8999999999999999,
+     "pointsRounded": 1,
+     "maxPoints": 30
+    },
+    {
+     "value": "47 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "94%",
+     "points": 0.75,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T21:00",
+   "score": 73.375,
+   "rounded": 73,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (66%) and feels-like temperature (24°C).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 28.174999999999997,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "66%",
+     "points": 10.2,
+     "pointsRounded": 10,
+     "maxPoints": 30
+    },
+    {
+     "value": "2 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "0",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "33%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T22:00",
+   "score": 45.65833333333333,
+   "rounded": 46,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (99%) and wind (33 km/h).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "99%",
+     "points": 0.3,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "33 km/h",
+     "points": 4.733333333333334,
+     "pointsRounded": 5,
+     "maxPoints": 20
+    },
+    {
+     "value": "9",
+     "points": 1.6250000000000016,
+     "pointsRounded": 2,
+     "maxPoints": 10
+    },
+    {
+     "value": "68%",
+     "points": 4.0,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-01T23:00",
+   "score": 42.09166666666667,
+   "rounded": 42,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-12°C) and rain chance (49%).",
+   "factors": [
+    {
+     "value": "-12°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "49%",
+     "points": 15.299999999999999,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T00:00",
+   "score": 66.13333333333333,
+   "rounded": 66,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (27°C) and UV index (10).",
+   "factors": [
+    {
+     "value": "27°C",
+     "points": 22.05,
+     "pointsRounded": 22,
+     "maxPoints": 35
+    },
+    {
+     "value": "23%",
+     "points": 23.099999999999998,
+     "pointsRounded": 23,
+     "maxPoints": 30
+    },
+    {
+     "value": "16 km/h",
+     "points": 15.733333333333334,
+     "pointsRounded": 16,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.24999999999999858,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T01:00",
+   "score": 47.025,
+   "rounded": 47,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (41°C) and rain chance (28%).",
+   "factors": [
+    {
+     "value": "41°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "28%",
+     "points": 21.599999999999998,
+     "pointsRounded": 22,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.8,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 3.625000000000001,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "50%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T02:00",
+   "score": 52.68333333333334,
+   "rounded": 53,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-11°C) and rain chance (23%).",
+   "factors": [
+    {
+     "value": "-11°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "23%",
+     "points": 23.099999999999998,
+     "pointsRounded": 23,
+     "maxPoints": 30
+    },
+    {
+     "value": "16 km/h",
+     "points": 16.333333333333336,
+     "pointsRounded": 16,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.25,
+     "pointsRounded": 8,
+     "maxPoints": 10
+    },
+    {
+     "value": "51%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T03:00",
+   "score": 72.5,
+   "rounded": 73,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (32°C) and rain chance (17%).",
+   "factors": [
+    {
+     "value": "32°C",
+     "points": 14.349999999999996,
+     "pointsRounded": 14,
+     "maxPoints": 35
+    },
+    {
+     "value": "17%",
+     "points": 24.9,
+     "pointsRounded": 25,
+     "maxPoints": 30
+    },
+    {
+     "value": "9 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.25,
+     "pointsRounded": 8,
+     "maxPoints": 10
+    },
+    {
+     "value": "36%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T04:00",
+   "score": 44.9,
+   "rounded": 45,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (79%) and wind (50 km/h).",
+   "factors": [
+    {
+     "value": "7°C",
+     "points": 30.099999999999998,
+     "pointsRounded": 30,
+     "maxPoints": 35
+    },
+    {
+     "value": "79%",
+     "points": 6.3,
+     "pointsRounded": 6,
+     "maxPoints": 30
+    },
+    {
+     "value": "50 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 3.5,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "37%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T05:00",
+   "score": 82.49166666666666,
+   "rounded": 82,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the wind (26 km/h) and rain chance (12%).",
+   "factors": [
+    {
+     "value": "8°C",
+     "points": 31.674999999999997,
+     "pointsRounded": 32,
+     "maxPoints": 35
+    },
+    {
+     "value": "12%",
+     "points": 26.4,
+     "pointsRounded": 26,
+     "maxPoints": 30
+    },
+    {
+     "value": "26 km/h",
+     "points": 9.666666666666666,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 9.75,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "57%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T06:00",
+   "score": 50.25,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (39°C) and wind (33 km/h).",
+   "factors": [
+    {
+     "value": "39°C",
+     "points": 2.4499999999999997,
+     "pointsRounded": 2,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "33 km/h",
+     "points": 4.6000000000000005,
+     "pointsRounded": 5,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "72%",
+     "points": 3.5,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T07:00",
+   "score": 66.42500000000001,
+   "rounded": 66,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (50 km/h) and rain chance (30%).",
+   "factors": [
+    {
+     "value": "8°C",
+     "points": 30.800000000000004,
+     "pointsRounded": 31,
+     "maxPoints": 35
+    },
+    {
+     "value": "30%",
+     "points": 21.0,
+     "pointsRounded": 21,
+     "maxPoints": 30
+    },
+    {
+     "value": "50 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 9.75,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T08:00",
+   "score": 43.8,
+   "rounded": 44,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (89%) and wind (37 km/h).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 28.174999999999997,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "89%",
+     "points": 3.3,
+     "pointsRounded": 3,
+     "maxPoints": 30
+    },
+    {
+     "value": "37 km/h",
+     "points": 2.199999999999997,
+     "pointsRounded": 2,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.5,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "87%",
+     "points": 1.625,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T09:00",
+   "score": 59.45,
+   "rounded": 59,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (35°C) and UV index (10).",
+   "factors": [
+    {
+     "value": "35°C",
+     "points": 9.625,
+     "pointsRounded": 10,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "0 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T10:00",
+   "score": 26.100000000000005,
+   "rounded": 26,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (99%) and feels-like temperature (33°C).",
+   "factors": [
+    {
+     "value": "33°C",
+     "points": 12.425000000000004,
+     "pointsRounded": 12,
+     "maxPoints": 35
+    },
+    {
+     "value": "99%",
+     "points": 0.3,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "41 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.0,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "65%",
+     "points": 4.375,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T11:00",
+   "score": 56.475,
+   "rounded": 56,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (91%) and feels-like temperature (4°C).",
+   "factors": [
+    {
+     "value": "4°C",
+     "points": 24.325,
+     "pointsRounded": 24,
+     "maxPoints": 35
+    },
+    {
+     "value": "91%",
+     "points": 2.6999999999999997,
+     "pointsRounded": 3,
+     "maxPoints": 30
+    },
+    {
+     "value": "17 km/h",
+     "points": 15.200000000000001,
+     "pointsRounded": 15,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.25,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "31%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T12:00",
+   "score": 68.8,
+   "rounded": 69,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (32°C) and UV index (5).",
+   "factors": [
+    {
+     "value": "32°C",
+     "points": 14.349999999999996,
+     "pointsRounded": 14,
+     "maxPoints": 35
+    },
+    {
+     "value": "11%",
+     "points": 26.7,
+     "pointsRounded": 27,
+     "maxPoints": 30
+    },
+    {
+     "value": "1 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 5.75,
+     "pointsRounded": 6,
+     "maxPoints": 10
+    },
+    {
+     "value": "84%",
+     "points": 2.0,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T13:00",
+   "score": 73.9,
+   "rounded": 74,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (87%).",
+   "factors": [
+    {
+     "value": "13°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "87%",
+     "points": 3.9,
+     "pointsRounded": 4,
+     "maxPoints": 30
+    },
+    {
+     "value": "5 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "39%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T14:00",
+   "score": 30.10833333333333,
+   "rounded": 30,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (-10°C) and rain chance (49%).",
+   "factors": [
+    {
+     "value": "-10°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "49%",
+     "points": 15.299999999999999,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 9.933333333333332,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T15:00",
+   "score": 53.55,
+   "rounded": 54,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (65%) and feels-like temperature (27°C).",
+   "factors": [
+    {
+     "value": "27°C",
+     "points": 23.275,
+     "pointsRounded": 23,
+     "maxPoints": 35
+    },
+    {
+     "value": "65%",
+     "points": 10.5,
+     "pointsRounded": 11,
+     "maxPoints": 30
+    },
+    {
+     "value": "18 km/h",
+     "points": 14.4,
+     "pointsRounded": 14,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 4.499999999999999,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "93%",
+     "points": 0.875,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T16:00",
+   "score": 62.375,
+   "rounded": 62,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (45 km/h) and feels-like temperature (0°C).",
+   "factors": [
+    {
+     "value": "0°C",
+     "points": 17.674999999999997,
+     "pointsRounded": 18,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "45 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "42%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T17:00",
+   "score": 71.65833333333333,
+   "rounded": 72,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (25 km/h) and UV index (10).",
+   "factors": [
+    {
+     "value": "11°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "22%",
+     "points": 23.4,
+     "pointsRounded": 23,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 10.133333333333333,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.24999999999999858,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "77%",
+     "points": 2.875,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T18:00",
+   "score": 80.28333333333333,
+   "rounded": 80,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the feels-like temperature (28°C) and wind (16 km/h).",
+   "factors": [
+    {
+     "value": "28°C",
+     "points": 21.0,
+     "pointsRounded": 21,
+     "maxPoints": 35
+    },
+    {
+     "value": "2%",
+     "points": 29.4,
+     "pointsRounded": 29,
+     "maxPoints": 30
+    },
+    {
+     "value": "16 km/h",
+     "points": 16.133333333333333,
+     "pointsRounded": 16,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.875,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T19:00",
+   "score": 43.51666666666666,
+   "rounded": 44,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (35°C) and wind (32 km/h).",
+   "factors": [
+    {
+     "value": "35°C",
+     "points": 8.574999999999994,
+     "pointsRounded": 9,
+     "maxPoints": 35
+    },
+    {
+     "value": "37%",
+     "points": 18.9,
+     "pointsRounded": 19,
+     "maxPoints": 30
+    },
+    {
+     "value": "32 km/h",
+     "points": 5.666666666666666,
+     "pointsRounded": 6,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 5.75,
+     "pointsRounded": 6,
+     "maxPoints": 10
+    },
+    {
+     "value": "63%",
+     "points": 4.625,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T20:00",
+   "score": 54.05,
+   "rounded": 54,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-7°C) and rain chance (36%).",
+   "factors": [
+    {
+     "value": "-7°C",
+     "points": 4.725,
+     "pointsRounded": 5,
+     "maxPoints": 35
+    },
+    {
+     "value": "36%",
+     "points": 19.2,
+     "pointsRounded": 19,
+     "maxPoints": 30
+    },
+    {
+     "value": "7 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.125,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "53%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-02T21:00",
+   "score": 73.1875,
+   "rounded": 73,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (49%) and feels-like temperature (24°C).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 27.825,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "49%",
+     "points": 15.299999999999999,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0625,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T00:00",
+   "score": 58.825,
+   "rounded": 59,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (43 km/h) and feels-like temperature (25°C).",
+   "factors": [
+    {
+     "value": "25°C",
+     "points": 26.075,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "43 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 3.75,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "40%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T01:00",
+   "score": 37.16666666666667,
+   "rounded": 37,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (100%) and feels-like temperature (-3°C).",
+   "factors": [
+    {
+     "value": "-3°C",
+     "points": 13.125,
+     "pointsRounded": 13,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T02:00",
+   "score": 50.06666666666667,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (90%) and feels-like temperature (2°C).",
+   "factors": [
+    {
+     "value": "2°C",
+     "points": 21.7,
+     "pointsRounded": 22,
+     "maxPoints": 35
+    },
+    {
+     "value": "90%",
+     "points": 3.0,
+     "pointsRounded": 3,
+     "maxPoints": 30
+    },
+    {
+     "value": "13 km/h",
+     "points": 17.86666666666667,
+     "pointsRounded": 18,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "56%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T03:00",
+   "score": 35.93333333333333,
+   "rounded": 36,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (-11°C) and wind (25 km/h).",
+   "factors": [
+    {
+     "value": "-11°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "30%",
+     "points": 21.0,
+     "pointsRounded": 21,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 9.933333333333332,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "30%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T04:00",
+   "score": 56.6,
+   "rounded": 57,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (30°C) and wind (26 km/h).",
+   "factors": [
+    {
+     "value": "30°C",
+     "points": 16.974999999999998,
+     "pointsRounded": 17,
+     "maxPoints": 35
+    },
+    {
+     "value": "17%",
+     "points": 24.9,
+     "pointsRounded": 25,
+     "maxPoints": 30
+    },
+    {
+     "value": "26 km/h",
+     "points": 9.600000000000001,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "45%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T05:00",
+   "score": 25.0,
+   "rounded": 25,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (40°C) and rain chance (50%).",
+   "factors": [
+    {
+     "value": "40°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T06:00",
+   "score": 51.375,
+   "rounded": 51,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (100%) and feels-like temperature (5°C).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.25,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "0 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T07:00",
+   "score": 30.94166666666667,
+   "rounded": 31,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (41°C) and rain chance (57%).",
+   "factors": [
+    {
+     "value": "41°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "57%",
+     "points": 12.900000000000002,
+     "pointsRounded": 13,
+     "maxPoints": 30
+    },
+    {
+     "value": "21 km/h",
+     "points": 12.666666666666668,
+     "pointsRounded": 13,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 3.125,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "82%",
+     "points": 2.2499999999999996,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T08:00",
+   "score": 94.625,
+   "rounded": 95,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (10%).",
+   "factors": [
+    {
+     "value": "18°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "10%",
+     "points": 27.0,
+     "pointsRounded": 27,
+     "maxPoints": 30
+    },
+    {
+     "value": "9 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "79%",
+     "points": 2.625,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T09:00",
+   "score": 88.94999999999999,
+   "rounded": 89,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (20%) and humidity (99%).",
+   "factors": [
+    {
+     "value": "10°C",
+     "points": 34.824999999999996,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T10:00",
+   "score": 67.0,
+   "rounded": 67,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (46 km/h) and rain chance (40%).",
+   "factors": [
+    {
+     "value": "19°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "40%",
+     "points": 18.0,
+     "pointsRounded": 18,
+     "maxPoints": 30
+    },
+    {
+     "value": "46 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "68%",
+     "points": 4.0,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T11:00",
+   "score": 32.00833333333333,
+   "rounded": 32,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (-12°C) and rain chance (51%).",
+   "factors": [
+    {
+     "value": "-12°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 9.933333333333332,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T12:00",
+   "score": 85.775,
+   "rounded": 86,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the feels-like temperature (5°C) and UV index (6).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.075,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T13:00",
+   "score": 51.53333333333333,
+   "rounded": 52,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-7°C) and rain chance (38%).",
+   "factors": [
+    {
+     "value": "-7°C",
+     "points": 4.725,
+     "pointsRounded": 5,
+     "maxPoints": 35
+    },
+    {
+     "value": "38%",
+     "points": 18.599999999999998,
+     "pointsRounded": 19,
+     "maxPoints": 30
+    },
+    {
+     "value": "13 km/h",
+     "points": 18.333333333333336,
+     "pointsRounded": 18,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 6.875,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "76%",
+     "points": 3.0,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T14:00",
+   "score": 64.85,
+   "rounded": 65,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (82%) and wind (19 km/h).",
+   "factors": [
+    {
+     "value": "12°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "82%",
+     "points": 5.3999999999999995,
+     "pointsRounded": 5,
+     "maxPoints": 30
+    },
+    {
+     "value": "19 km/h",
+     "points": 14.200000000000001,
+     "pointsRounded": 14,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.25,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "31%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T15:00",
+   "score": 29.249999999999996,
+   "rounded": 29,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (92%) and wind (43 km/h).",
+   "factors": [
+    {
+     "value": "31°C",
+     "points": 16.099999999999998,
+     "pointsRounded": 16,
+     "maxPoints": 35
+    },
+    {
+     "value": "92%",
+     "points": 2.4,
+     "pointsRounded": 2,
+     "maxPoints": 30
+    },
+    {
+     "value": "43 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "94%",
+     "points": 0.75,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T16:00",
+   "score": 65.65,
+   "rounded": 66,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (49%) and feels-like temperature (5°C).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.25,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "49%",
+     "points": 15.299999999999999,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.6,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T17:00",
+   "score": 63.575,
+   "rounded": 64,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (-8°C) and rain chance (10%).",
+   "factors": [
+    {
+     "value": "-8°C",
+     "points": 3.3250000000000006,
+     "pointsRounded": 3,
+     "maxPoints": 35
+    },
+    {
+     "value": "10%",
+     "points": 27.0,
+     "pointsRounded": 27,
+     "maxPoints": 30
+    },
+    {
+     "value": "3 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.125,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "67%",
+     "points": 4.125,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T18:00",
+   "score": 50.375,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (49 km/h) and rain chance (49%).",
+   "factors": [
+    {
+     "value": "2°C",
+     "points": 21.7,
+     "pointsRounded": 22,
+     "maxPoints": 35
+    },
+    {
+     "value": "49%",
+     "points": 15.299999999999999,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "49 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.25,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "67%",
+     "points": 4.125,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T19:00",
+   "score": 75.85833333333333,
+   "rounded": 76,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the UV index (11) and wind (21 km/h).",
+   "factors": [
+    {
+     "value": "7°C",
+     "points": 29.224999999999998,
+     "pointsRounded": 29,
+     "maxPoints": 35
+    },
+    {
+     "value": "3%",
+     "points": 29.099999999999998,
+     "pointsRounded": 29,
+     "maxPoints": 30
+    },
+    {
+     "value": "21 km/h",
+     "points": 12.533333333333335,
+     "pointsRounded": 13,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "32%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T20:00",
+   "score": 34.825,
+   "rounded": 35,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (-11°C) and rain chance (57%).",
+   "factors": [
+    {
+     "value": "-11°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "57%",
+     "points": 12.900000000000002,
+     "pointsRounded": 13,
+     "maxPoints": 30
+    },
+    {
+     "value": "12 km/h",
+     "points": 18.8,
+     "pointsRounded": 19,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "75%",
+     "points": 3.125,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T21:00",
+   "score": 83.525,
+   "rounded": 84,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the feels-like temperature (5°C).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.775,
+     "pointsRounded": 27,
+     "maxPoints": 35
+    },
+    {
+     "value": "3%",
+     "points": 29.099999999999998,
+     "pointsRounded": 29,
+     "maxPoints": 30
+    },
+    {
+     "value": "14 km/h",
+     "points": 17.400000000000002,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 7.375,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "77%",
+     "points": 2.875,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T22:00",
+   "score": 94.88749999999999,
+   "rounded": 95,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the UV index (6).",
+   "factors": [
+    {
+     "value": "20°C",
+     "points": 34.824999999999996,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "0%",
+     "points": 30.0,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "0 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0625,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-03T23:00",
+   "score": 50.4,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-5°C) and UV index (11).",
+   "factors": [
+    {
+     "value": "-5°C",
+     "points": 9.274999999999999,
+     "pointsRounded": 9,
+     "maxPoints": 35
+    },
+    {
+     "value": "25%",
+     "points": 22.5,
+     "pointsRounded": 23,
+     "maxPoints": 30
+    },
+    {
+     "value": "18 km/h",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "71%",
+     "points": 3.625,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T00:00",
+   "score": 35.00833333333333,
+   "rounded": 35,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (70%) and feels-like temperature (0°C).",
+   "factors": [
+    {
+     "value": "0°C",
+     "points": 18.2,
+     "pointsRounded": 18,
+     "maxPoints": 35
+    },
+    {
+     "value": "70%",
+     "points": 9.0,
+     "pointsRounded": 9,
+     "maxPoints": 30
+    },
+    {
+     "value": "34 km/h",
+     "points": 3.9333333333333345,
+     "pointsRounded": 4,
+     "maxPoints": 20
+    },
+    {
+     "value": "9",
+     "points": 1.375,
+     "pointsRounded": 1,
+     "maxPoints": 10
+    },
+    {
+     "value": "80%",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T01:00",
+   "score": 59.483333333333334,
+   "rounded": 59,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (71%) and wind (27 km/h).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "71%",
+     "points": 8.7,
+     "pointsRounded": 9,
+     "maxPoints": 30
+    },
+    {
+     "value": "27 km/h",
+     "points": 8.533333333333333,
+     "pointsRounded": 9,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 6.875,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "97%",
+     "points": 0.375,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T02:00",
+   "score": 67.35833333333333,
+   "rounded": 67,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (-3°C) and rain chance (14%).",
+   "factors": [
+    {
+     "value": "-3°C",
+     "points": 11.725,
+     "pointsRounded": 12,
+     "maxPoints": 35
+    },
+    {
+     "value": "14%",
+     "points": 25.8,
+     "pointsRounded": 26,
+     "maxPoints": 30
+    },
+    {
+     "value": "14 km/h",
+     "points": 17.333333333333336,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "80%",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T03:00",
+   "score": 59.466666666666676,
+   "rounded": 59,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (35°C) and rain chance (19%).",
+   "factors": [
+    {
+     "value": "35°C",
+     "points": 8.050000000000004,
+     "pointsRounded": 8,
+     "maxPoints": 35
+    },
+    {
+     "value": "19%",
+     "points": 24.3,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "16 km/h",
+     "points": 15.866666666666669,
+     "pointsRounded": 16,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 6.25,
+     "pointsRounded": 6,
+     "maxPoints": 10
+    },
+    {
+     "value": "46%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T04:00",
+   "score": 54.66666666666667,
+   "rounded": 55,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (100%) and feels-like temperature (24°C).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 28.0,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T05:00",
+   "score": 56.59166666666667,
+   "rounded": 57,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-4°C) and UV index (10).",
+   "factors": [
+    {
+     "value": "-4°C",
+     "points": 10.85,
+     "pointsRounded": 11,
+     "maxPoints": 35
+    },
+    {
+     "value": "17%",
+     "points": 24.9,
+     "pointsRounded": 25,
+     "maxPoints": 30
+    },
+    {
+     "value": "14 km/h",
+     "points": 17.466666666666665,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "73%",
+     "points": 3.375,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T06:00",
+   "score": 85.325,
+   "rounded": 85,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the UV index (8) and feels-like temperature (24°C).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 27.825,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "0%",
+     "points": 30.0,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T07:00",
+   "score": 89.97500000000001,
+   "rounded": 90,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the UV index (7).",
+   "factors": [
+    {
+     "value": "13°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "6%",
+     "points": 28.2,
+     "pointsRounded": 28,
+     "maxPoints": 30
+    },
+    {
+     "value": "11 km/h",
+     "points": 19.400000000000002,
+     "pointsRounded": 19,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 3.8749999999999996,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "72%",
+     "points": 3.5,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T08:00",
+   "score": 55.516666666666666,
+   "rounded": 56,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (84%) and UV index (7).",
+   "factors": [
+    {
+     "value": "7°C",
+     "points": 29.224999999999998,
+     "pointsRounded": 29,
+     "maxPoints": 35
+    },
+    {
+     "value": "84%",
+     "points": 4.8,
+     "pointsRounded": 5,
+     "maxPoints": 30
+    },
+    {
+     "value": "18 km/h",
+     "points": 14.866666666666669,
+     "pointsRounded": 15,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 4.0,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "79%",
+     "points": 2.625,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T09:00",
+   "score": 53.825,
+   "rounded": 54,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (41°C) and rain chance (21%).",
+   "factors": [
+    {
+     "value": "41°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T10:00",
+   "score": 60.991666666666674,
+   "rounded": 61,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (-3°C) and UV index (8).",
+   "factors": [
+    {
+     "value": "-3°C",
+     "points": 13.125,
+     "pointsRounded": 13,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T11:00",
+   "score": 58.675,
+   "rounded": 59,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-3°C) and rain chance (55%).",
+   "factors": [
+    {
+     "value": "-3°C",
+     "points": 11.549999999999997,
+     "pointsRounded": 12,
+     "maxPoints": 35
+    },
+    {
+     "value": "55%",
+     "points": 13.499999999999998,
+     "pointsRounded": 13,
+     "maxPoints": 30
+    },
+    {
+     "value": "8 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "0",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "71%",
+     "points": 3.625,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T12:00",
+   "score": 54.16666666666667,
+   "rounded": 54,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (100%) and UV index (8).",
+   "factors": [
+    {
+     "value": "10°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T13:00",
+   "score": 64.475,
+   "rounded": 64,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (88%) and humidity (98%).",
+   "factors": [
+    {
+     "value": "12°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "88%",
+     "points": 3.5999999999999996,
+     "pointsRounded": 4,
+     "maxPoints": 30
+    },
+    {
+     "value": "16 km/h",
+     "points": 16.0,
+     "pointsRounded": 16,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 9.625,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "98%",
+     "points": 0.25,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T14:00",
+   "score": 35.55,
+   "rounded": 36,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (81%) and wind (42 km/h).",
+   "factors": [
+    {
+     "value": "4°C",
+     "points": 24.849999999999998,
+     "pointsRounded": 25,
+     "maxPoints": 35
+    },
+    {
+     "value": "81%",
+     "points": 5.7,
+     "pointsRounded": 6,
+     "maxPoints": 30
+    },
+    {
+     "value": "42 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "48%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T15:00",
+   "score": 63.45833333333333,
+   "rounded": 63,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (31 km/h) and feels-like temperature (3°C).",
+   "factors": [
+    {
+     "value": "3°C",
+     "points": 22.4,
+     "pointsRounded": 22,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "31 km/h",
+     "points": 5.933333333333332,
+     "pointsRounded": 6,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 9.625,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "88%",
+     "points": 1.5,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T16:00",
+   "score": 45.858333333333334,
+   "rounded": 46,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (87%) and wind (32 km/h).",
+   "factors": [
+    {
+     "value": "22°C",
+     "points": 31.499999999999996,
+     "pointsRounded": 31,
+     "maxPoints": 35
+    },
+    {
+     "value": "87%",
+     "points": 3.9,
+     "pointsRounded": 4,
+     "maxPoints": 30
+    },
+    {
+     "value": "32 km/h",
+     "points": 5.333333333333335,
+     "pointsRounded": 5,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "53%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T17:00",
+   "score": 64.225,
+   "rounded": 64,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (-2°C) and rain chance (36%).",
+   "factors": [
+    {
+     "value": "-2°C",
+     "points": 13.649999999999999,
+     "pointsRounded": 14,
+     "maxPoints": 35
+    },
+    {
+     "value": "36%",
+     "points": 19.2,
+     "pointsRounded": 19,
+     "maxPoints": 30
+    },
+    {
+     "value": "1 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "89%",
+     "points": 1.375,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T18:00",
+   "score": 39.0,
+   "rounded": 39,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (88%) and wind (47 km/h).",
+   "factors": [
+    {
+     "value": "7°C",
+     "points": 29.400000000000002,
+     "pointsRounded": 29,
+     "maxPoints": 35
+    },
+    {
+     "value": "88%",
+     "points": 3.5999999999999996,
+     "pointsRounded": 4,
+     "maxPoints": 30
+    },
+    {
+     "value": "47 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 3.125,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "77%",
+     "points": 2.875,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T19:00",
+   "score": 15.0,
+   "rounded": 15,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (40°C) and rain chance (80%).",
+   "factors": [
+    {
+     "value": "40°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "80%",
+     "points": 6.0,
+     "pointsRounded": 6,
+     "maxPoints": 30
+    },
+    {
+     "value": "49 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 6.375,
+     "pointsRounded": 6,
+     "maxPoints": 10
+    },
+    {
+     "value": "79%",
+     "points": 2.625,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T20:00",
+   "score": 57.27499999999999,
+   "rounded": 57,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (47 km/h) and rain chance (64%).",
+   "factors": [
+    {
+     "value": "21°C",
+     "points": 33.599999999999994,
+     "pointsRounded": 34,
+     "maxPoints": 35
+    },
+    {
+     "value": "64%",
+     "points": 10.799999999999999,
+     "pointsRounded": 11,
+     "maxPoints": 30
+    },
+    {
+     "value": "47 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 7.875,
+     "pointsRounded": 8,
+     "maxPoints": 10
+    },
+    {
+     "value": "31%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T21:00",
+   "score": 30.299999999999997,
+   "rounded": 30,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (-12°C) and rain chance (49%).",
+   "factors": [
+    {
+     "value": "-12°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "49%",
+     "points": 15.299999999999999,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T22:00",
+   "score": 45.6,
+   "rounded": 46,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (98%) and wind (43 km/h).",
+   "factors": [
+    {
+     "value": "11°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "98%",
+     "points": 0.6,
+     "pointsRounded": 1,
+     "maxPoints": 30
+    },
+    {
+     "value": "43 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.25,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "94%",
+     "points": 0.75,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-04T23:00",
+   "score": 63.25,
+   "rounded": 63,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (1°C) and rain chance (34%).",
+   "factors": [
+    {
+     "value": "1°C",
+     "points": 19.599999999999998,
+     "pointsRounded": 20,
+     "maxPoints": 35
+    },
+    {
+     "value": "34%",
+     "points": 19.8,
+     "pointsRounded": 20,
+     "maxPoints": 30
+    },
+    {
+     "value": "23 km/h",
+     "points": 11.6,
+     "pointsRounded": 12,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 7.25,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "42%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T00:00",
+   "score": 74.52499999999999,
+   "rounded": 75,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (51%) and UV index (8).",
+   "factors": [
+    {
+     "value": "20°C",
+     "points": 34.824999999999996,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "80%",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T01:00",
+   "score": 44.77499999999999,
+   "rounded": 45,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (33°C) and wind (43 km/h).",
+   "factors": [
+    {
+     "value": "33°C",
+     "points": 11.899999999999995,
+     "pointsRounded": 12,
+     "maxPoints": 35
+    },
+    {
+     "value": "5%",
+     "points": 28.5,
+     "pointsRounded": 29,
+     "maxPoints": 30
+    },
+    {
+     "value": "43 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "85%",
+     "points": 1.875,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T02:00",
+   "score": 66.75,
+   "rounded": 67,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (49 km/h) and rain chance (30%).",
+   "factors": [
+    {
+     "value": "18°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "30%",
+     "points": 21.0,
+     "pointsRounded": 21,
+     "maxPoints": 30
+    },
+    {
+     "value": "49 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.875,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "85%",
+     "points": 1.875,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T03:00",
+   "score": 67.825,
+   "rounded": 68,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (40 km/h) and feels-like temperature (24°C).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 28.0,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T04:00",
+   "score": 77.875,
+   "rounded": 78,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (50%) and feels-like temperature (24°C).",
+   "factors": [
+    {
+     "value": "24°C",
+     "points": 28.0,
+     "pointsRounded": 28,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T05:00",
+   "score": 40.7,
+   "rounded": 41,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (80%) and feels-like temperature (33°C).",
+   "factors": [
+    {
+     "value": "33°C",
+     "points": 12.075,
+     "pointsRounded": 12,
+     "maxPoints": 35
+    },
+    {
+     "value": "80%",
+     "points": 6.0,
+     "pointsRounded": 6,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "79%",
+     "points": 2.625,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T06:00",
+   "score": 85.10833333333333,
+   "rounded": 85,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (42%).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "42%",
+     "points": 17.4,
+     "pointsRounded": 17,
+     "maxPoints": 30
+    },
+    {
+     "value": "13 km/h",
+     "points": 18.333333333333336,
+     "pointsRounded": 18,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "65%",
+     "points": 4.375,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T07:00",
+   "score": 50.72916666666667,
+   "rounded": 51,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-12°C) and rain chance (20%).",
+   "factors": [
+    {
+     "value": "-12°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0625,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T08:00",
+   "score": 88.52499999999999,
+   "rounded": 89,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (21%) and humidity (100%).",
+   "factors": [
+    {
+     "value": "10°C",
+     "points": 34.824999999999996,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "0 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T09:00",
+   "score": 49.63333333333333,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (30°C) and rain chance (51%).",
+   "factors": [
+    {
+     "value": "30°C",
+     "points": 17.5,
+     "pointsRounded": 18,
+     "maxPoints": 35
+    },
+    {
+     "value": "51%",
+     "points": 14.7,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 9.933333333333332,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T10:00",
+   "score": 38.84166666666667,
+   "rounded": 39,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (100%) and feels-like temperature (0°C).",
+   "factors": [
+    {
+     "value": "0°C",
+     "points": 16.974999999999998,
+     "pointsRounded": 17,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.86666666666667,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "37%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T11:00",
+   "score": 36.13333333333333,
+   "rounded": 36,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (41°C) and wind (25 km/h).",
+   "factors": [
+    {
+     "value": "41°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 9.933333333333332,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "80%",
+     "points": 2.5,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T12:00",
+   "score": 60.14166666666667,
+   "rounded": 60,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (40 km/h) and feels-like temperature (5°C).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.075,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.06666666666666857,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T13:00",
+   "score": 59.825,
+   "rounded": 60,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-10°C) and humidity (99%).",
+   "factors": [
+    {
+     "value": "-10°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "0",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T14:00",
+   "score": 70.575,
+   "rounded": 71,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (53%) and wind (27 km/h).",
+   "factors": [
+    {
+     "value": "14°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "53%",
+     "points": 14.1,
+     "pointsRounded": 14,
+     "maxPoints": 30
+    },
+    {
+     "value": "27 km/h",
+     "points": 8.6,
+     "pointsRounded": 9,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 7.875,
+     "pointsRounded": 8,
+     "maxPoints": 10
+    },
+    {
+     "value": "40%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T15:00",
+   "score": 34.66666666666667,
+   "rounded": 35,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (100%) and feels-like temperature (-3°C).",
+   "factors": [
+    {
+     "value": "-3°C",
+     "points": 13.125,
+     "pointsRounded": 13,
+     "maxPoints": 35
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.666666666666668,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T16:00",
+   "score": 38.225,
+   "rounded": 38,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the feels-like temperature (39°C) and wind (41 km/h).",
+   "factors": [
+    {
+     "value": "39°C",
+     "points": 1.9249999999999998,
+     "pointsRounded": 2,
+     "maxPoints": 35
+    },
+    {
+     "value": "19%",
+     "points": 24.3,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "41 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "84%",
+     "points": 2.0,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T17:00",
+   "score": 43.199999999999996,
+   "rounded": 43,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (47 km/h) and rain chance (54%).",
+   "factors": [
+    {
+     "value": "25°C",
+     "points": 26.775,
+     "pointsRounded": 27,
+     "maxPoints": 35
+    },
+    {
+     "value": "54%",
+     "points": 13.799999999999999,
+     "pointsRounded": 14,
+     "maxPoints": 30
+    },
+    {
+     "value": "47 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "9",
+     "points": 1.75,
+     "pointsRounded": 2,
+     "maxPoints": 10
+    },
+    {
+     "value": "93%",
+     "points": 0.875,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T18:00",
+   "score": 43.93333333333333,
+   "rounded": 44,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-12°C) and wind (25 km/h).",
+   "factors": [
+    {
+     "value": "-12°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "25 km/h",
+     "points": 9.933333333333332,
+     "pointsRounded": 10,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T19:00",
+   "score": 49.86666666666666,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-2°C) and rain chance (64%).",
+   "factors": [
+    {
+     "value": "-2°C",
+     "points": 13.299999999999999,
+     "pointsRounded": 13,
+     "maxPoints": 35
+    },
+    {
+     "value": "64%",
+     "points": 10.799999999999999,
+     "pointsRounded": 11,
+     "maxPoints": 30
+    },
+    {
+     "value": "17 km/h",
+     "points": 15.266666666666666,
+     "pointsRounded": 15,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 7.0,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "72%",
+     "points": 3.5,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T20:00",
+   "score": 53.45,
+   "rounded": 53,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (-1°C) and wind (31 km/h).",
+   "factors": [
+    {
+     "value": "-1°C",
+     "points": 15.749999999999998,
+     "pointsRounded": 16,
+     "maxPoints": 35
+    },
+    {
+     "value": "45%",
+     "points": 16.5,
+     "pointsRounded": 17,
+     "maxPoints": 30
+    },
+    {
+     "value": "31 km/h",
+     "points": 6.2,
+     "pointsRounded": 6,
+     "maxPoints": 20
+    },
+    {
+     "value": "0",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "56%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T21:00",
+   "score": 66.5,
+   "rounded": 67,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (67%) and wind (30 km/h).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "67%",
+     "points": 9.9,
+     "pointsRounded": 10,
+     "maxPoints": 30
+    },
+    {
+     "value": "30 km/h",
+     "points": 6.6000000000000005,
+     "pointsRounded": 7,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "50%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T22:00",
+   "score": 49.583333333333336,
+   "rounded": 50,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (93%) and feels-like temperature (29°C).",
+   "factors": [
+    {
+     "value": "29°C",
+     "points": 19.25,
+     "pointsRounded": 19,
+     "maxPoints": 35
+    },
+    {
+     "value": "93%",
+     "points": 2.1,
+     "pointsRounded": 2,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 19.733333333333334,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 8.25,
+     "pointsRounded": 8,
+     "maxPoints": 10
+    },
+    {
+     "value": "98%",
+     "points": 0.25,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-05T23:00",
+   "score": 75.39999999999999,
+   "rounded": 75,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (30°C) and rain chance (21%).",
+   "factors": [
+    {
+     "value": "30°C",
+     "points": 17.324999999999992,
+     "pointsRounded": 17,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.375,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T00:00",
+   "score": 65.23333333333333,
+   "rounded": 65,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (34 km/h) and rain chance (52%).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "52%",
+     "points": 14.399999999999999,
+     "pointsRounded": 14,
+     "maxPoints": 30
+    },
+    {
+     "value": "34 km/h",
+     "points": 4.333333333333335,
+     "pointsRounded": 4,
+     "maxPoints": 20
+    },
+    {
+     "value": "5",
+     "points": 6.5,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "31%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T01:00",
+   "score": 65.68333333333332,
+   "rounded": 66,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the wind (39 km/h) and rain chance (32%).",
+   "factors": [
+    {
+     "value": "21°C",
+     "points": 33.599999999999994,
+     "pointsRounded": 34,
+     "maxPoints": 35
+    },
+    {
+     "value": "32%",
+     "points": 20.4,
+     "pointsRounded": 20,
+     "maxPoints": 30
+    },
+    {
+     "value": "39 km/h",
+     "points": 0.9333333333333315,
+     "pointsRounded": 1,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "94%",
+     "points": 0.75,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T02:00",
+   "score": 46.725,
+   "rounded": 47,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (40°C) and UV index (10).",
+   "factors": [
+    {
+     "value": "40°C",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 35
+    },
+    {
+     "value": "0%",
+     "points": 30.0,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.6,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T03:00",
+   "score": 64.325,
+   "rounded": 64,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the feels-like temperature (35°C) and UV index (10).",
+   "factors": [
+    {
+     "value": "35°C",
+     "points": 9.625,
+     "pointsRounded": 10,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "10",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "60%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T04:00",
+   "score": 81.05000000000001,
+   "rounded": 81,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the feels-like temperature (5°C) and rain chance (20%).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.075,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.6,
+     "pointsRounded": 17,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.375,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T05:00",
+   "score": 64.55,
+   "rounded": 65,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (61%) and wind (32 km/h).",
+   "factors": [
+    {
+     "value": "19°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "61%",
+     "points": 11.7,
+     "pointsRounded": 12,
+     "maxPoints": 30
+    },
+    {
+     "value": "32 km/h",
+     "points": 5.599999999999998,
+     "pointsRounded": 6,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "82%",
+     "points": 2.2499999999999996,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T06:00",
+   "score": 55.5,
+   "rounded": 56,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (40 km/h) and rain chance (50%).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.25,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.375,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "61%",
+     "points": 4.875,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T07:00",
+   "score": 51.025,
+   "rounded": 51,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (45 km/h) and rain chance (53%).",
+   "factors": [
+    {
+     "value": "4°C",
+     "points": 23.799999999999997,
+     "pointsRounded": 24,
+     "maxPoints": 35
+    },
+    {
+     "value": "53%",
+     "points": 14.1,
+     "pointsRounded": 14,
+     "maxPoints": 30
+    },
+    {
+     "value": "45 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.125,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "68%",
+     "points": 4.0,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T08:00",
+   "score": 88.02499999999999,
+   "rounded": 88,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (21%) and humidity (99%).",
+   "factors": [
+    {
+     "value": "20°C",
+     "points": 34.824999999999996,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "21%",
+     "points": 23.7,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "0 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "3",
+     "points": 9.375,
+     "pointsRounded": 9,
+     "maxPoints": 10
+    },
+    {
+     "value": "99%",
+     "points": 0.125,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T09:00",
+   "score": 44.233333333333334,
+   "rounded": 44,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (37 km/h) and feels-like temperature (0°C).",
+   "factors": [
+    {
+     "value": "0°C",
+     "points": 17.849999999999998,
+     "pointsRounded": 18,
+     "maxPoints": 35
+    },
+    {
+     "value": "45%",
+     "points": 16.5,
+     "pointsRounded": 17,
+     "maxPoints": 30
+    },
+    {
+     "value": "37 km/h",
+     "points": 2.1333333333333373,
+     "pointsRounded": 2,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 2.75,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "38%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T10:00",
+   "score": 43.49166666666666,
+   "rounded": 43,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (38°C) and wind (37 km/h).",
+   "factors": [
+    {
+     "value": "38°C",
+     "points": 4.199999999999995,
+     "pointsRounded": 4,
+     "maxPoints": 35
+    },
+    {
+     "value": "19%",
+     "points": 24.3,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "37 km/h",
+     "points": 1.8666666666666658,
+     "pointsRounded": 2,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 8.125,
+     "pointsRounded": 8,
+     "maxPoints": 10
+    },
+    {
+     "value": "42%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T11:00",
+   "score": 80.0,
+   "rounded": 80,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (50%) and humidity (100%).",
+   "factors": [
+    {
+     "value": "20°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "50%",
+     "points": 15.0,
+     "pointsRounded": 15,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T12:00",
+   "score": 86.075,
+   "rounded": 86,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the feels-like temperature (5°C) and humidity (100%).",
+   "factors": [
+    {
+     "value": "5°C",
+     "points": 26.075,
+     "pointsRounded": 26,
+     "maxPoints": 35
+    },
+    {
+     "value": "0%",
+     "points": 30.0,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "0",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T13:00",
+   "score": 94.0,
+   "rounded": 94,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the rain chance (20%).",
+   "factors": [
+    {
+     "value": "10°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "20%",
+     "points": 24.0,
+     "pointsRounded": 24,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "10%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T14:00",
+   "score": 54.52499999999999,
+   "rounded": 55,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (44 km/h) and rain chance (47%).",
+   "factors": [
+    {
+     "value": "23°C",
+     "points": 30.624999999999996,
+     "pointsRounded": 31,
+     "maxPoints": 35
+    },
+    {
+     "value": "47%",
+     "points": 15.899999999999999,
+     "pointsRounded": 16,
+     "maxPoints": 30
+    },
+    {
+     "value": "44 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "8",
+     "points": 3.0,
+     "pointsRounded": 3,
+     "maxPoints": 10
+    },
+    {
+     "value": "53%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T15:00",
+   "score": 48.575,
+   "rounded": 49,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (86%) and wind (41 km/h).",
+   "factors": [
+    {
+     "value": "11°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "86%",
+     "points": 4.2,
+     "pointsRounded": 4,
+     "maxPoints": 30
+    },
+    {
+     "value": "41 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "7",
+     "points": 4.375,
+     "pointsRounded": 4,
+     "maxPoints": 10
+    },
+    {
+     "value": "35%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T16:00",
+   "score": 61.96666666666667,
+   "rounded": 62,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (80%) and UV index (9).",
+   "factors": [
+    {
+     "value": "15°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "80%",
+     "points": 6.0,
+     "pointsRounded": 6,
+     "maxPoints": 30
+    },
+    {
+     "value": "15 km/h",
+     "points": 16.466666666666665,
+     "pointsRounded": 16,
+     "maxPoints": 20
+    },
+    {
+     "value": "9",
+     "points": 1.4999999999999987,
+     "pointsRounded": 1,
+     "maxPoints": 10
+    },
+    {
+     "value": "76%",
+     "points": 3.0,
+     "pointsRounded": 3,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T17:00",
+   "score": 47.26666666666667,
+   "rounded": 47,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the wind (40 km/h) and feels-like temperature (0°C).",
+   "factors": [
+    {
+     "value": "0°C",
+     "points": 17.5,
+     "pointsRounded": 18,
+     "maxPoints": 35
+    },
+    {
+     "value": "1%",
+     "points": 29.7,
+     "pointsRounded": 30,
+     "maxPoints": 30
+    },
+    {
+     "value": "40 km/h",
+     "points": 0.06666666666666857,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "11",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T18:00",
+   "score": 73.58333333333333,
+   "rounded": 74,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (47%) and feels-like temperature (4°C).",
+   "factors": [
+    {
+     "value": "4°C",
+     "points": 24.325,
+     "pointsRounded": 24,
+     "maxPoints": 35
+    },
+    {
+     "value": "47%",
+     "points": 15.899999999999999,
+     "pointsRounded": 16,
+     "maxPoints": 30
+    },
+    {
+     "value": "10 km/h",
+     "points": 19.733333333333334,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "71%",
+     "points": 3.625,
+     "pointsRounded": 4,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T19:00",
+   "score": 67.175,
+   "rounded": 67,
+   "rating": "Good",
+   "explanation": "Lowered mostly by the rain chance (54%) and wind (28 km/h).",
+   "factors": [
+    {
+     "value": "17°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "54%",
+     "points": 13.799999999999999,
+     "pointsRounded": 14,
+     "maxPoints": 30
+    },
+    {
+     "value": "28 km/h",
+     "points": 8.0,
+     "pointsRounded": 8,
+     "maxPoints": 20
+    },
+    {
+     "value": "6",
+     "points": 5.375,
+     "pointsRounded": 5,
+     "maxPoints": 10
+    },
+    {
+     "value": "38%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T20:00",
+   "score": 94.2,
+   "rounded": 94,
+   "rating": "Great",
+   "explanation": "Lowered mostly by the humidity (92%).",
+   "factors": [
+    {
+     "value": "18°C",
+     "points": 35.0,
+     "pointsRounded": 35,
+     "maxPoints": 35
+    },
+    {
+     "value": "6%",
+     "points": 28.2,
+     "pointsRounded": 28,
+     "maxPoints": 30
+    },
+    {
+     "value": "7 km/h",
+     "points": 20.0,
+     "pointsRounded": 20,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "92%",
+     "points": 1.0,
+     "pointsRounded": 1,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T21:00",
+   "score": 36.19166666666667,
+   "rounded": 36,
+   "rating": "Poor",
+   "explanation": "Lowered mostly by the rain chance (69%) and wind (39 km/h).",
+   "factors": [
+    {
+     "value": "30°C",
+     "points": 16.8,
+     "pointsRounded": 17,
+     "maxPoints": 35
+    },
+    {
+     "value": "69%",
+     "points": 9.299999999999999,
+     "pointsRounded": 9,
+     "maxPoints": 30
+    },
+    {
+     "value": "39 km/h",
+     "points": 0.46666666666666856,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "4",
+     "points": 7.25,
+     "pointsRounded": 7,
+     "maxPoints": 10
+    },
+    {
+     "value": "81%",
+     "points": 2.375,
+     "pointsRounded": 2,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T22:00",
+   "score": 41.06666666666666,
+   "rounded": 41,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the feels-like temperature (36°C) and rain chance (81%).",
+   "factors": [
+    {
+     "value": "36°C",
+     "points": 6.3,
+     "pointsRounded": 6,
+     "maxPoints": 35
+    },
+    {
+     "value": "81%",
+     "points": 5.7,
+     "pointsRounded": 6,
+     "maxPoints": 30
+    },
+    {
+     "value": "11 km/h",
+     "points": 19.066666666666666,
+     "pointsRounded": 19,
+     "maxPoints": 20
+    },
+    {
+     "value": "1",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "100%",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 5
+    }
+   ]
+  },
+  {
+   "time": "2026-10-06T23:00",
+   "score": 42.375,
+   "rounded": 42,
+   "rating": "Fair",
+   "explanation": "Lowered mostly by the rain chance (84%) and wind (42 km/h).",
+   "factors": [
+    {
+     "value": "27°C",
+     "points": 22.575,
+     "pointsRounded": 23,
+     "maxPoints": 35
+    },
+    {
+     "value": "84%",
+     "points": 4.8,
+     "pointsRounded": 5,
+     "maxPoints": 30
+    },
+    {
+     "value": "42 km/h",
+     "points": 0.0,
+     "pointsRounded": 0,
+     "maxPoints": 20
+    },
+    {
+     "value": "2",
+     "points": 10.0,
+     "pointsRounded": 10,
+     "maxPoints": 10
+    },
+    {
+     "value": "34%",
+     "points": 5.0,
+     "pointsRounded": 5,
+     "maxPoints": 5
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "now": "2026-09-30T00:59",
+   "best": {
+    "start": "2026-09-30T19:00",
+    "end": "2026-09-30T21:00",
+    "score": 75.15,
+    "rounded": 75,
+    "description": "Comfortable temperature and light wind. High UV, so wear sunscreen."
+   },
+   "others": [
+    {
+     "start": "2026-09-30T13:00",
+     "end": "2026-09-30T15:00",
+     "score": 64.49166666666667,
+     "rounded": 64,
+     "description": "Low rain chance and comfortable temperature."
+    },
+    {
+     "start": "2026-09-30T21:00",
+     "end": "2026-09-30T23:00",
+     "score": 64.43125,
+     "rounded": 64,
+     "description": "Comfortable temperature. High UV, so wear sunscreen."
+    },
+    {
+     "start": "2026-09-30T08:00",
+     "end": "2026-09-30T10:00",
+     "score": 61.770833333333336,
+     "rounded": 62,
+     "description": "Comfortable temperature and light wind. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-09-30T07:59",
+   "best": {
+    "start": "2026-09-30T19:00",
+    "end": "2026-09-30T21:00",
+    "score": 75.15,
+    "rounded": 75,
+    "description": "Comfortable temperature and light wind. High UV, so wear sunscreen."
+   },
+   "others": [
+    {
+     "start": "2026-09-30T13:00",
+     "end": "2026-09-30T15:00",
+     "score": 64.49166666666667,
+     "rounded": 64,
+     "description": "Low rain chance and comfortable temperature."
+    },
+    {
+     "start": "2026-09-30T21:00",
+     "end": "2026-09-30T23:00",
+     "score": 64.43125,
+     "rounded": 64,
+     "description": "Comfortable temperature. High UV, so wear sunscreen."
+    },
+    {
+     "start": "2026-09-30T08:00",
+     "end": "2026-09-30T10:00",
+     "score": 61.770833333333336,
+     "rounded": 62,
+     "description": "Comfortable temperature and light wind. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-09-30T14:00",
+   "best": {
+    "start": "2026-09-30T19:00",
+    "end": "2026-09-30T21:00",
+    "score": 75.15,
+    "rounded": 75,
+    "description": "Comfortable temperature and light wind. High UV, so wear sunscreen."
+   },
+   "others": [
+    {
+     "start": "2026-09-30T21:00",
+     "end": "2026-09-30T23:00",
+     "score": 64.43125,
+     "rounded": 64,
+     "description": "Comfortable temperature. High UV, so wear sunscreen."
+    },
+    {
+     "start": "2026-10-01T13:00",
+     "end": "2026-10-01T15:00",
+     "score": 61.8625,
+     "rounded": 62,
+     "description": "Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-01T10:00",
+     "end": "2026-10-01T12:00",
+     "score": 60.22083333333333,
+     "rounded": 60,
+     "description": "Low rain chance. Cold, so dress in layers."
+    }
+   ]
+  },
+  {
+   "now": "2026-09-30T21:01",
+   "best": {
+    "start": "2026-10-01T17:00",
+    "end": "2026-10-01T19:00",
+    "score": 82.57499999999999,
+    "rounded": 83,
+    "description": "Comfortable temperature and light wind."
+   },
+   "others": [
+    {
+     "start": "2026-10-01T13:00",
+     "end": "2026-10-01T15:00",
+     "score": 61.8625,
+     "rounded": 62,
+     "description": "Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-01T15:00",
+     "end": "2026-10-01T17:00",
+     "score": 60.81458333333333,
+     "rounded": 61,
+     "description": "Rain is likely, so plan for wet roads."
+    },
+    {
+     "start": "2026-10-01T10:00",
+     "end": "2026-10-01T12:00",
+     "score": 60.22083333333333,
+     "rounded": 60,
+     "description": "Low rain chance. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-01T20:00",
+     "end": "2026-10-01T22:00",
+     "score": 60.0125,
+     "rounded": 60,
+     "description": "Comfortable temperature and low UV. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-01T04:01",
+   "best": {
+    "start": "2026-10-01T17:00",
+    "end": "2026-10-01T19:00",
+    "score": 82.57499999999999,
+    "rounded": 83,
+    "description": "Comfortable temperature and light wind."
+   },
+   "others": [
+    {
+     "start": "2026-10-01T13:00",
+     "end": "2026-10-01T15:00",
+     "score": 61.8625,
+     "rounded": 62,
+     "description": "Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-01T15:00",
+     "end": "2026-10-01T17:00",
+     "score": 60.81458333333333,
+     "rounded": 61,
+     "description": "Rain is likely, so plan for wet roads."
+    },
+    {
+     "start": "2026-10-01T10:00",
+     "end": "2026-10-01T12:00",
+     "score": 60.22083333333333,
+     "rounded": 60,
+     "description": "Low rain chance. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-01T20:00",
+     "end": "2026-10-01T22:00",
+     "score": 60.0125,
+     "rounded": 60,
+     "description": "Comfortable temperature and low UV. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-01T11:59",
+   "best": {
+    "start": "2026-10-01T17:00",
+    "end": "2026-10-01T19:00",
+    "score": 82.57499999999999,
+    "rounded": 83,
+    "description": "Comfortable temperature and light wind."
+   },
+   "others": [
+    {
+     "start": "2026-10-02T05:00",
+     "end": "2026-10-02T07:00",
+     "score": 66.37083333333334,
+     "rounded": 66,
+     "description": "Low rain chance and comfortable temperature. Windy, so expect some headwind."
+    },
+    {
+     "start": "2026-10-01T13:00",
+     "end": "2026-10-01T15:00",
+     "score": 61.8625,
+     "rounded": 62,
+     "description": "Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-01T15:00",
+     "end": "2026-10-01T17:00",
+     "score": 60.81458333333333,
+     "rounded": 61,
+     "description": "Rain is likely, so plan for wet roads."
+    },
+    {
+     "start": "2026-10-01T20:00",
+     "end": "2026-10-01T22:00",
+     "score": 60.0125,
+     "rounded": 60,
+     "description": "Comfortable temperature and low UV. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-01T18:30",
+   "best": {
+    "start": "2026-10-02T17:00",
+    "end": "2026-10-02T19:00",
+    "score": 75.97083333333333,
+    "rounded": 76,
+    "description": "Low rain chance and comfortable temperature. High UV, so wear sunscreen."
+   },
+   "others": [
+    {
+     "start": "2026-10-02T12:00",
+     "end": "2026-10-02T14:00",
+     "score": 71.35,
+     "rounded": 71,
+     "description": "Comfortable temperature and light wind."
+    },
+    {
+     "start": "2026-10-02T05:00",
+     "end": "2026-10-02T07:00",
+     "score": 66.37083333333334,
+     "rounded": 66,
+     "description": "Low rain chance and comfortable temperature. Windy, so expect some headwind."
+    },
+    {
+     "start": "2026-10-01T20:00",
+     "end": "2026-10-01T22:00",
+     "score": 60.0125,
+     "rounded": 60,
+     "description": "Comfortable temperature and low UV. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-02T01:30",
+   "best": {
+    "start": "2026-10-02T17:00",
+    "end": "2026-10-02T19:00",
+    "score": 75.97083333333333,
+    "rounded": 76,
+    "description": "Low rain chance and comfortable temperature. High UV, so wear sunscreen."
+   },
+   "others": [
+    {
+     "start": "2026-10-02T12:00",
+     "end": "2026-10-02T14:00",
+     "score": 71.35,
+     "rounded": 71,
+     "description": "Comfortable temperature and light wind."
+    },
+    {
+     "start": "2026-10-02T05:00",
+     "end": "2026-10-02T07:00",
+     "score": 66.37083333333334,
+     "rounded": 66,
+     "description": "Low rain chance and comfortable temperature. Windy, so expect some headwind."
+    },
+    {
+     "start": "2026-10-02T20:00",
+     "end": "2026-10-02T22:00",
+     "score": 63.61875,
+     "rounded": 64,
+     "description": "Light wind."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-02T08:01",
+   "best": {
+    "start": "2026-10-03T08:00",
+    "end": "2026-10-03T10:00",
+    "score": 91.7875,
+    "rounded": 92,
+    "description": "Low rain chance and comfortable temperature."
+   },
+   "others": [
+    {
+     "start": "2026-10-02T17:00",
+     "end": "2026-10-02T19:00",
+     "score": 75.97083333333333,
+     "rounded": 76,
+     "description": "Low rain chance and comfortable temperature. High UV, so wear sunscreen."
+    },
+    {
+     "start": "2026-10-02T12:00",
+     "end": "2026-10-02T14:00",
+     "score": 71.35,
+     "rounded": 71,
+     "description": "Comfortable temperature and light wind."
+    },
+    {
+     "start": "2026-10-02T20:00",
+     "end": "2026-10-02T22:00",
+     "score": 63.61875,
+     "rounded": 64,
+     "description": "Light wind."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-02T15:59",
+   "best": {
+    "start": "2026-10-03T08:00",
+    "end": "2026-10-03T10:00",
+    "score": 91.7875,
+    "rounded": 92,
+    "description": "Low rain chance and comfortable temperature."
+   },
+   "others": [
+    {
+     "start": "2026-10-02T17:00",
+     "end": "2026-10-02T19:00",
+     "score": 75.97083333333333,
+     "rounded": 76,
+     "description": "Low rain chance and comfortable temperature. High UV, so wear sunscreen."
+    },
+    {
+     "start": "2026-10-03T12:00",
+     "end": "2026-10-03T14:00",
+     "score": 68.65416666666667,
+     "rounded": 69,
+     "description": "Low rain chance and light wind. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-03T16:00",
+     "end": "2026-10-03T18:00",
+     "score": 64.61250000000001,
+     "rounded": 65,
+     "description": "Light wind. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-02T20:00",
+     "end": "2026-10-02T22:00",
+     "score": 63.61875,
+     "rounded": 64,
+     "description": "Light wind."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-02T22:59",
+   "best": {
+    "start": "2026-10-03T08:00",
+    "end": "2026-10-03T10:00",
+    "score": 91.7875,
+    "rounded": 92,
+    "description": "Low rain chance and comfortable temperature."
+   },
+   "others": [
+    {
+     "start": "2026-10-03T21:00",
+     "end": "2026-10-03T23:00",
+     "score": 89.20625,
+     "rounded": 89,
+     "description": "Low rain chance and comfortable temperature."
+    },
+    {
+     "start": "2026-10-03T12:00",
+     "end": "2026-10-03T14:00",
+     "score": 68.65416666666667,
+     "rounded": 69,
+     "description": "Low rain chance and light wind. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-03T16:00",
+     "end": "2026-10-03T18:00",
+     "score": 64.61250000000001,
+     "rounded": 65,
+     "description": "Light wind. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-03T18:00",
+     "end": "2026-10-03T20:00",
+     "score": 63.11666666666667,
+     "rounded": 63,
+     "description": "Cold, so dress in layers."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-03T05:01",
+   "best": {
+    "start": "2026-10-03T08:00",
+    "end": "2026-10-03T10:00",
+    "score": 91.7875,
+    "rounded": 92,
+    "description": "Low rain chance and comfortable temperature."
+   },
+   "others": [
+    {
+     "start": "2026-10-03T21:00",
+     "end": "2026-10-03T23:00",
+     "score": 89.20625,
+     "rounded": 89,
+     "description": "Low rain chance and comfortable temperature."
+    },
+    {
+     "start": "2026-10-03T12:00",
+     "end": "2026-10-03T14:00",
+     "score": 68.65416666666667,
+     "rounded": 69,
+     "description": "Low rain chance and light wind. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-03T16:00",
+     "end": "2026-10-03T18:00",
+     "score": 64.61250000000001,
+     "rounded": 65,
+     "description": "Light wind. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-03T18:00",
+     "end": "2026-10-03T20:00",
+     "score": 63.11666666666667,
+     "rounded": 63,
+     "description": "Cold, so dress in layers."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-03T12:30",
+   "best": {
+    "start": "2026-10-03T21:00",
+    "end": "2026-10-03T23:00",
+    "score": 89.20625,
+    "rounded": 89,
+    "description": "Low rain chance and comfortable temperature."
+   },
+   "others": [
+    {
+     "start": "2026-10-04T06:00",
+     "end": "2026-10-04T08:00",
+     "score": 87.65,
+     "rounded": 88,
+     "description": "Low rain chance and comfortable temperature. High UV, so wear sunscreen."
+    },
+    {
+     "start": "2026-10-03T16:00",
+     "end": "2026-10-03T18:00",
+     "score": 64.61250000000001,
+     "rounded": 65,
+     "description": "Light wind. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-03T18:00",
+     "end": "2026-10-03T20:00",
+     "score": 63.11666666666667,
+     "rounded": 63,
+     "description": "Cold, so dress in layers."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-03T19:01",
+   "best": {
+    "start": "2026-10-03T21:00",
+    "end": "2026-10-03T23:00",
+    "score": 89.20625,
+    "rounded": 89,
+    "description": "Low rain chance and comfortable temperature."
+   },
+   "others": [
+    {
+     "start": "2026-10-04T06:00",
+     "end": "2026-10-04T08:00",
+     "score": 87.65,
+     "rounded": 88,
+     "description": "Low rain chance and comfortable temperature. High UV, so wear sunscreen."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-04T02:01",
+   "best": {
+    "start": "2026-10-04T06:00",
+    "end": "2026-10-04T08:00",
+    "score": 87.65,
+    "rounded": 88,
+    "description": "Low rain chance and comfortable temperature. High UV, so wear sunscreen."
+   },
+   "others": []
+  },
+  {
+   "now": "2026-10-04T09:01",
+   "best": {
+    "start": "2026-10-05T07:00",
+    "end": "2026-10-05T09:00",
+    "score": 69.62708333333333,
+    "rounded": 70,
+    "description": "Light wind. Cold, so dress in layers."
+   },
+   "others": [
+    {
+     "start": "2026-10-05T05:00",
+     "end": "2026-10-05T07:00",
+     "score": 62.90416666666667,
+     "rounded": 63,
+     "description": "Light wind. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-04T16:59",
+   "best": {
+    "start": "2026-10-05T07:00",
+    "end": "2026-10-05T09:00",
+    "score": 69.62708333333333,
+    "rounded": 70,
+    "description": "Light wind. Cold, so dress in layers."
+   },
+   "others": [
+    {
+     "start": "2026-10-05T13:00",
+     "end": "2026-10-05T15:00",
+     "score": 65.2,
+     "rounded": 65,
+     "description": "Low UV. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-05T05:00",
+     "end": "2026-10-05T07:00",
+     "score": 62.90416666666667,
+     "rounded": 63,
+     "description": "Light wind. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-04T23:01",
+   "best": {
+    "start": "2026-10-05T07:00",
+    "end": "2026-10-05T09:00",
+    "score": 69.62708333333333,
+    "rounded": 70,
+    "description": "Light wind. Cold, so dress in layers."
+   },
+   "others": [
+    {
+     "start": "2026-10-05T13:00",
+     "end": "2026-10-05T15:00",
+     "score": 65.2,
+     "rounded": 65,
+     "description": "Low UV. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-05T05:00",
+     "end": "2026-10-05T07:00",
+     "score": 62.90416666666667,
+     "rounded": 63,
+     "description": "Light wind. Rain is likely, so plan for wet roads."
+    },
+    {
+     "start": "2026-10-05T22:00",
+     "end": "2026-10-06T00:00",
+     "score": 62.49166666666666,
+     "rounded": 62,
+     "description": "Light wind. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-05T06:30",
+   "best": {
+    "start": "2026-10-05T07:00",
+    "end": "2026-10-05T09:00",
+    "score": 69.62708333333333,
+    "rounded": 70,
+    "description": "Light wind. Cold, so dress in layers."
+   },
+   "others": [
+    {
+     "start": "2026-10-05T13:00",
+     "end": "2026-10-05T15:00",
+     "score": 65.2,
+     "rounded": 65,
+     "description": "Low UV. Cold, so dress in layers."
+    },
+    {
+     "start": "2026-10-05T22:00",
+     "end": "2026-10-06T00:00",
+     "score": 62.49166666666666,
+     "rounded": 62,
+     "description": "Light wind. Rain is likely, so plan for wet roads."
+    },
+    {
+     "start": "2026-10-06T05:00",
+     "end": "2026-10-06T07:00",
+     "score": 60.025,
+     "rounded": 60,
+     "description": "Comfortable temperature and low UV. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-05T13:30",
+   "best": {
+    "start": "2026-10-06T12:00",
+    "end": "2026-10-06T14:00",
+    "score": 90.0375,
+    "rounded": 90,
+    "description": "Low rain chance and light wind."
+   },
+   "others": [
+    {
+     "start": "2026-10-06T07:00",
+     "end": "2026-10-06T09:00",
+     "score": 69.52499999999999,
+     "rounded": 70,
+     "description": "Comfortable temperature."
+    },
+    {
+     "start": "2026-10-05T22:00",
+     "end": "2026-10-06T00:00",
+     "score": 62.49166666666666,
+     "rounded": 62,
+     "description": "Light wind. Rain is likely, so plan for wet roads."
+    },
+    {
+     "start": "2026-10-06T10:00",
+     "end": "2026-10-06T12:00",
+     "score": 61.74583333333333,
+     "rounded": 62,
+     "description": "The best conditions coming up."
+    },
+    {
+     "start": "2026-10-06T05:00",
+     "end": "2026-10-06T07:00",
+     "score": 60.025,
+     "rounded": 60,
+     "description": "Comfortable temperature and low UV. Rain is likely, so plan for wet roads."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-05T20:59",
+   "best": {
+    "start": "2026-10-06T12:00",
+    "end": "2026-10-06T14:00",
+    "score": 90.0375,
+    "rounded": 90,
+    "description": "Low rain chance and light wind."
+   },
+   "others": [
+    {
+     "start": "2026-10-06T19:00",
+     "end": "2026-10-06T21:00",
+     "score": 80.6875,
+     "rounded": 81,
+     "description": "Comfortable temperature."
+    },
+    {
+     "start": "2026-10-06T07:00",
+     "end": "2026-10-06T09:00",
+     "score": 69.52499999999999,
+     "rounded": 70,
+     "description": "Comfortable temperature."
+    },
+    {
+     "start": "2026-10-05T22:00",
+     "end": "2026-10-06T00:00",
+     "score": 62.49166666666666,
+     "rounded": 62,
+     "description": "Light wind. Rain is likely, so plan for wet roads."
+    },
+    {
+     "start": "2026-10-06T10:00",
+     "end": "2026-10-06T12:00",
+     "score": 61.74583333333333,
+     "rounded": 62,
+     "description": "The best conditions coming up."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-06T03:00",
+   "best": {
+    "start": "2026-10-06T12:00",
+    "end": "2026-10-06T14:00",
+    "score": 90.0375,
+    "rounded": 90,
+    "description": "Low rain chance and light wind."
+   },
+   "others": [
+    {
+     "start": "2026-10-06T19:00",
+     "end": "2026-10-06T21:00",
+     "score": 80.6875,
+     "rounded": 81,
+     "description": "Comfortable temperature."
+    },
+    {
+     "start": "2026-10-06T07:00",
+     "end": "2026-10-06T09:00",
+     "score": 69.52499999999999,
+     "rounded": 70,
+     "description": "Comfortable temperature."
+    },
+    {
+     "start": "2026-10-06T10:00",
+     "end": "2026-10-06T12:00",
+     "score": 61.74583333333333,
+     "rounded": 62,
+     "description": "The best conditions coming up."
+    },
+    {
+     "start": "2026-10-06T17:00",
+     "end": "2026-10-06T19:00",
+     "score": 60.425,
+     "rounded": 60,
+     "description": "Cold, so dress in layers."
+    }
+   ]
+  },
+  {
+   "now": "2026-10-06T10:30",
+   "best": {
+    "start": "2026-10-06T12:00",
+    "end": "2026-10-06T14:00",
+    "score": 90.0375,
+    "rounded": 90,
+    "description": "Low rain chance and light wind."
+   },
+   "others": [
+    {
+     "start": "2026-10-06T19:00",
+     "end": "2026-10-06T21:00",
+     "score": 80.6875,
+     "rounded": 81,
+     "description": "Comfortable temperature."
+    },
+    {
+     "start": "2026-10-06T17:00",
+     "end": "2026-10-06T19:00",
+     "score": 60.425,
+     "rounded": 60,
+     "description": "Cold, so dress in layers."
+    }
+   ]
+  }
+ ]
+}

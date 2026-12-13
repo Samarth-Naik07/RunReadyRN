@@ -1,0 +1,1689 @@
+{
+ "hours": [
+  {
+   "time": "2026-09-30T00:00",
+   "temperature": 40.1,
+   "apparentTemperature": 37.7,
+   "precipitationProbability": 82,
+   "relativeHumidity": 45,
+   "windSpeed": 48.5,
+   "uvIndex": 9.8,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-09-30T01:00",
+   "temperature": 31.4,
+   "apparentTemperature": 30.1,
+   "precipitationProbability": 51,
+   "relativeHumidity": 100,
+   "windSpeed": 10,
+   "uvIndex": 1.5,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-09-30T02:00",
+   "temperature": 15.4,
+   "apparentTemperature": 16.9,
+   "precipitationProbability": 44,
+   "relativeHumidity": 80,
+   "windSpeed": 44.4,
+   "uvIndex": 5.3,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-09-30T03:00",
+   "temperature": -3.3,
+   "apparentTemperature": -4.2,
+   "precipitationProbability": 51,
+   "relativeHumidity": 58,
+   "windSpeed": 6.3,
+   "uvIndex": 6.9,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-09-30T04:00",
+   "temperature": 10.5,
+   "apparentTemperature": 7.6,
+   "precipitationProbability": 26,
+   "relativeHumidity": 83,
+   "windSpeed": 16.9,
+   "uvIndex": 10.5,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-09-30T05:00",
+   "temperature": 17.9,
+   "apparentTemperature": 18.2,
+   "precipitationProbability": 22,
+   "relativeHumidity": 83,
+   "windSpeed": 46.3,
+   "uvIndex": 9.9,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-09-30T06:00",
+   "temperature": -12.7,
+   "apparentTemperature": -11.2,
+   "precipitationProbability": 85,
+   "relativeHumidity": 51,
+   "windSpeed": 3.1,
+   "uvIndex": 9.8,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-09-30T07:00",
+   "temperature": 4.7,
+   "apparentTemperature": 4.9,
+   "precipitationProbability": 100,
+   "relativeHumidity": 100,
+   "windSpeed": 15.1,
+   "uvIndex": 2,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-09-30T08:00",
+   "temperature": 27.2,
+   "apparentTemperature": 28.4,
+   "precipitationProbability": 58,
+   "relativeHumidity": 42,
+   "windSpeed": 2.9,
+   "uvIndex": 10.5,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-09-30T09:00",
+   "temperature": 16.3,
+   "apparentTemperature": 15,
+   "precipitationProbability": 50,
+   "relativeHumidity": 95,
+   "windSpeed": 21.6,
+   "uvIndex": 7.8,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-09-30T10:00",
+   "temperature": 17.6,
+   "apparentTemperature": 19.9,
+   "precipitationProbability": 92,
+   "relativeHumidity": 57,
+   "windSpeed": 23.7,
+   "uvIndex": 9.9,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-09-30T11:00",
+   "temperature": 22.5,
+   "apparentTemperature": 24,
+   "precipitationProbability": 50,
+   "relativeHumidity": 60,
+   "windSpeed": 55,
+   "uvIndex": 0,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-09-30T12:00",
+   "temperature": -11.2,
+   "apparentTemperature": -10.6,
+   "precipitationProbability": 21,
+   "relativeHumidity": 67,
+   "windSpeed": 22.3,
+   "uvIndex": 1.3,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-09-30T13:00",
+   "temperature": 40,
+   "apparentTemperature": 40.4,
+   "precipitationProbability": 2,
+   "relativeHumidity": 82,
+   "windSpeed": 18.2,
+   "uvIndex": 2.4,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-09-30T14:00",
+   "temperature": 5.3,
+   "apparentTemperature": 3.1,
+   "precipitationProbability": 15,
+   "relativeHumidity": 94,
+   "windSpeed": 9.6,
+   "uvIndex": 6.7,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-09-30T15:00",
+   "temperature": 0.5,
+   "apparentTemperature": -1.7,
+   "precipitationProbability": 98,
+   "relativeHumidity": 44,
+   "windSpeed": 13.8,
+   "uvIndex": 3,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-09-30T16:00",
+   "temperature": 23,
+   "apparentTemperature": 24.1,
+   "precipitationProbability": 100,
+   "relativeHumidity": 80,
+   "windSpeed": 55,
+   "uvIndex": 10,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-09-30T17:00",
+   "temperature": 5.9,
+   "apparentTemperature": 5,
+   "precipitationProbability": 1,
+   "relativeHumidity": 100,
+   "windSpeed": 40,
+   "uvIndex": 8,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-09-30T18:00",
+   "temperature": 25.9,
+   "apparentTemperature": 26.2,
+   "precipitationProbability": 26,
+   "relativeHumidity": 93,
+   "windSpeed": 43.7,
+   "uvIndex": 4.2,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-09-30T19:00",
+   "temperature": 15.2,
+   "apparentTemperature": 14.3,
+   "precipitationProbability": 21,
+   "relativeHumidity": 57,
+   "windSpeed": 5.8,
+   "uvIndex": 8,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-09-30T20:00",
+   "temperature": 24.1,
+   "apparentTemperature": 22.4,
+   "precipitationProbability": 32,
+   "relativeHumidity": 88,
+   "windSpeed": 22.9,
+   "uvIndex": 10.5,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-09-30T21:00",
+   "temperature": 30.3,
+   "apparentTemperature": 28.4,
+   "precipitationProbability": 4,
+   "relativeHumidity": 35,
+   "windSpeed": 26,
+   "uvIndex": 7.9,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-09-30T22:00",
+   "temperature": 4.5,
+   "apparentTemperature": 5,
+   "precipitationProbability": 51,
+   "relativeHumidity": 99,
+   "windSpeed": 15,
+   "uvIndex": 5.95,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-09-30T23:00",
+   "temperature": 26,
+   "apparentTemperature": 26.3,
+   "precipitationProbability": 69,
+   "relativeHumidity": 87,
+   "windSpeed": 47.9,
+   "uvIndex": 6.1,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-01T00:00",
+   "temperature": 10.3,
+   "apparentTemperature": 10.5,
+   "precipitationProbability": 85,
+   "relativeHumidity": 87,
+   "windSpeed": 34.6,
+   "uvIndex": 2.2,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-01T01:00",
+   "temperature": 37.8,
+   "apparentTemperature": 40,
+   "precipitationProbability": 21,
+   "relativeHumidity": 61,
+   "windSpeed": 39.9,
+   "uvIndex": 10,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-01T02:00",
+   "temperature": 6.9,
+   "apparentTemperature": 9.4,
+   "precipitationProbability": 51,
+   "relativeHumidity": 66,
+   "windSpeed": 41.5,
+   "uvIndex": 0.9,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-01T03:00",
+   "temperature": 35.7,
+   "apparentTemperature": 33,
+   "precipitationProbability": 88,
+   "relativeHumidity": 42,
+   "windSpeed": 26.3,
+   "uvIndex": 1.2,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-01T04:00",
+   "temperature": 40.3,
+   "apparentTemperature": 40,
+   "precipitationProbability": 21,
+   "relativeHumidity": 61,
+   "windSpeed": 39.9,
+   "uvIndex": 10,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-01T05:00",
+   "temperature": -1,
+   "apparentTemperature": 0,
+   "precipitationProbability": 66,
+   "relativeHumidity": 89,
+   "windSpeed": 4,
+   "uvIndex": 1.8,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-01T06:00",
+   "temperature": -3.7,
+   "apparentTemperature": -4.1,
+   "precipitationProbability": 82,
+   "relativeHumidity": 100,
+   "windSpeed": 14.4,
+   "uvIndex": 0.7,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-01T07:00",
+   "temperature": -0.8,
+   "apparentTemperature": 1.6,
+   "precipitationProbability": 50,
+   "relativeHumidity": 49,
+   "windSpeed": 49,
+   "uvIndex": 10.7,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-01T08:00",
+   "temperature": 13.5,
+   "apparentTemperature": 15.3,
+   "precipitationProbability": 89,
+   "relativeHumidity": 74,
+   "windSpeed": 33.1,
+   "uvIndex": 5,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-01T09:00",
+   "temperature": 38.8,
+   "apparentTemperature": 40.9,
+   "precipitationProbability": 86,
+   "relativeHumidity": 47,
+   "windSpeed": 14.4,
+   "uvIndex": 9.7,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-01T10:00",
+   "temperature": 7.9,
+   "apparentTemperature": 9.9,
+   "precipitationProbability": 21,
+   "relativeHumidity": 61,
+   "windSpeed": 39.9,
+   "uvIndex": 1.5,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-01T11:00",
+   "temperature": -4.3,
+   "apparentTemperature": -3.7,
+   "precipitationProbability": 18,
+   "relativeHumidity": 32,
+   "windSpeed": 39.1,
+   "uvIndex": 5.4,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-01T12:00",
+   "temperature": 0.7,
+   "apparentTemperature": 1.2,
+   "precipitationProbability": 36,
+   "relativeHumidity": 99,
+   "windSpeed": 38,
+   "uvIndex": 8.4,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-01T13:00",
+   "temperature": 10.9,
+   "apparentTemperature": 9.9,
+   "precipitationProbability": 51,
+   "relativeHumidity": 99,
+   "windSpeed": 9.9,
+   "uvIndex": 8,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-01T14:00",
+   "temperature": -5.2,
+   "apparentTemperature": -2.6,
+   "precipitationProbability": 5,
+   "relativeHumidity": 99,
+   "windSpeed": 40.6,
+   "uvIndex": 1.8,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-01T15:00",
+   "temperature": -2.2,
+   "apparentTemperature": -0.5,
+   "precipitationProbability": 50,
+   "relativeHumidity": 100,
+   "windSpeed": 9.9,
+   "uvIndex": 5.95,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-01T16:00",
+   "temperature": 19.2,
+   "apparentTemperature": 20,
+   "precipitationProbability": 50,
+   "relativeHumidity": 61,
+   "windSpeed": 39.9,
+   "uvIndex": 0,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-01T17:00",
+   "temperature": 15.1,
+   "apparentTemperature": 16.8,
+   "precipitationProbability": 24,
+   "relativeHumidity": 45,
+   "windSpeed": 16,
+   "uvIndex": 2.2,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-01T18:00",
+   "temperature": 14,
+   "apparentTemperature": 16.9,
+   "precipitationProbability": 73,
+   "relativeHumidity": 63,
+   "windSpeed": 6.8,
+   "uvIndex": 2.9,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-01T19:00",
+   "temperature": 5.4,
+   "apparentTemperature": 2.8,
+   "precipitationProbability": 26,
+   "relativeHumidity": 88,
+   "windSpeed": 10.8,
+   "uvIndex": 8,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-01T20:00",
+   "temperature": 12.5,
+   "apparentTemperature": 13.3,
+   "precipitationProbability": 97,
+   "relativeHumidity": 94,
+   "windSpeed": 46.9,
+   "uvIndex": 1.4,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-01T21:00",
+   "temperature": 23.1,
+   "apparentTemperature": 23.9,
+   "precipitationProbability": 66,
+   "relativeHumidity": 33,
+   "windSpeed": 1.9,
+   "uvIndex": 0.3,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-01T22:00",
+   "temperature": 18.7,
+   "apparentTemperature": 16.8,
+   "precipitationProbability": 99,
+   "relativeHumidity": 68,
+   "windSpeed": 32.9,
+   "uvIndex": 8.7,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-01T23:00",
+   "temperature": -11.9,
+   "apparentTemperature": -12,
+   "precipitationProbability": 49,
+   "relativeHumidity": 99,
+   "windSpeed": 15,
+   "uvIndex": 2,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-02T00:00",
+   "temperature": 29.4,
+   "apparentTemperature": 27.4,
+   "precipitationProbability": 23,
+   "relativeHumidity": 60,
+   "windSpeed": 16.4,
+   "uvIndex": 9.8,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-02T01:00",
+   "temperature": 41.3,
+   "apparentTemperature": 41.2,
+   "precipitationProbability": 28,
+   "relativeHumidity": 50,
+   "windSpeed": 14.8,
+   "uvIndex": 7.1,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-02T02:00",
+   "temperature": -9.8,
+   "apparentTemperature": -10.7,
+   "precipitationProbability": 23,
+   "relativeHumidity": 51,
+   "windSpeed": 15.5,
+   "uvIndex": 3.4,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-02T03:00",
+   "temperature": 29.8,
+   "apparentTemperature": 31.8,
+   "precipitationProbability": 17,
+   "relativeHumidity": 36,
+   "windSpeed": 8.5,
+   "uvIndex": 3.4,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-02T04:00",
+   "temperature": 5.4,
+   "apparentTemperature": 7.2,
+   "precipitationProbability": 79,
+   "relativeHumidity": 37,
+   "windSpeed": 49.7,
+   "uvIndex": 7.2,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-02T05:00",
+   "temperature": 10.5,
+   "apparentTemperature": 8.1,
+   "precipitationProbability": 12,
+   "relativeHumidity": 57,
+   "windSpeed": 25.5,
+   "uvIndex": 2.2,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-02T06:00",
+   "temperature": 40,
+   "apparentTemperature": 38.6,
+   "precipitationProbability": 1,
+   "relativeHumidity": 72,
+   "windSpeed": 33.1,
+   "uvIndex": 1.3,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-02T07:00",
+   "temperature": 9.4,
+   "apparentTemperature": 7.6,
+   "precipitationProbability": 30,
+   "relativeHumidity": 61,
+   "windSpeed": 49.7,
+   "uvIndex": 2.2,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-02T08:00",
+   "temperature": 24,
+   "apparentTemperature": 23.9,
+   "precipitationProbability": 89,
+   "relativeHumidity": 87,
+   "windSpeed": 36.7,
+   "uvIndex": 3.2,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-02T09:00",
+   "temperature": 32.5,
+   "apparentTemperature": 34.5,
+   "precipitationProbability": 1,
+   "relativeHumidity": 99,
+   "windSpeed": 0,
+   "uvIndex": 10,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-02T10:00",
+   "temperature": 32.1,
+   "apparentTemperature": 32.9,
+   "precipitationProbability": 99,
+   "relativeHumidity": 65,
+   "windSpeed": 41.3,
+   "uvIndex": 2.8,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-02T11:00",
+   "temperature": 2.7,
+   "apparentTemperature": 3.9,
+   "precipitationProbability": 91,
+   "relativeHumidity": 31,
+   "windSpeed": 17.2,
+   "uvIndex": 2.6,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-02T12:00",
+   "temperature": 33.6,
+   "apparentTemperature": 31.8,
+   "precipitationProbability": 11,
+   "relativeHumidity": 84,
+   "windSpeed": 0.5,
+   "uvIndex": 5.4,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-02T13:00",
+   "temperature": 10.2,
+   "apparentTemperature": 13.1,
+   "precipitationProbability": 87,
+   "relativeHumidity": 39,
+   "windSpeed": 5.2,
+   "uvIndex": 0.5,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-02T14:00",
+   "temperature": -12.1,
+   "apparentTemperature": -10,
+   "precipitationProbability": 49,
+   "relativeHumidity": 61,
+   "windSpeed": 25.1,
+   "uvIndex": 11.2,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-02T15:00",
+   "temperature": 24.7,
+   "apparentTemperature": 26.7,
+   "precipitationProbability": 65,
+   "relativeHumidity": 93,
+   "windSpeed": 18.4,
+   "uvIndex": 6.4,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-02T16:00",
+   "temperature": 0.3,
+   "apparentTemperature": 0.1,
+   "precipitationProbability": 1,
+   "relativeHumidity": 42,
+   "windSpeed": 44.6,
+   "uvIndex": 1.2,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-02T17:00",
+   "temperature": 12.9,
+   "apparentTemperature": 10.5,
+   "precipitationProbability": 22,
+   "relativeHumidity": 77,
+   "windSpeed": 24.8,
+   "uvIndex": 9.8,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-02T18:00",
+   "temperature": 29.9,
+   "apparentTemperature": 28,
+   "precipitationProbability": 2,
+   "relativeHumidity": 61,
+   "windSpeed": 15.8,
+   "uvIndex": 2.9,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-02T19:00",
+   "temperature": 34.8,
+   "apparentTemperature": 35.1,
+   "precipitationProbability": 37,
+   "relativeHumidity": 63,
+   "windSpeed": 31.5,
+   "uvIndex": 5.4,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-02T20:00",
+   "temperature": -9.2,
+   "apparentTemperature": -7.3,
+   "precipitationProbability": 36,
+   "relativeHumidity": 53,
+   "windSpeed": 7,
+   "uvIndex": 5.9,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-02T21:00",
+   "temperature": 21.2,
+   "apparentTemperature": 24.1,
+   "precipitationProbability": 49,
+   "relativeHumidity": 60,
+   "windSpeed": 10,
+   "uvIndex": 5.95,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-03T00:00",
+   "temperature": 23.4,
+   "apparentTemperature": 25.1,
+   "precipitationProbability": 20,
+   "relativeHumidity": 40,
+   "windSpeed": 43.2,
+   "uvIndex": 7,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-03T01:00",
+   "temperature": -0.8,
+   "apparentTemperature": -2.5,
+   "precipitationProbability": 100,
+   "relativeHumidity": 61,
+   "windSpeed": 15,
+   "uvIndex": 8,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-03T02:00",
+   "temperature": 3.4,
+   "apparentTemperature": 2.4,
+   "precipitationProbability": 90,
+   "relativeHumidity": 56,
+   "windSpeed": 13.2,
+   "uvIndex": 8,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-03T03:00",
+   "temperature": -12.1,
+   "apparentTemperature": -10.5,
+   "precipitationProbability": 30,
+   "relativeHumidity": 30,
+   "windSpeed": 25.1,
+   "uvIndex": 10.1,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-03T04:00",
+   "temperature": 28.6,
+   "apparentTemperature": 30.3,
+   "precipitationProbability": 17,
+   "relativeHumidity": 45,
+   "windSpeed": 25.6,
+   "uvIndex": 9.9,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T05:00",
+   "temperature": 37.8,
+   "apparentTemperature": 40,
+   "precipitationProbability": 50,
+   "relativeHumidity": 100,
+   "windSpeed": 25,
+   "uvIndex": 11.2,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T06:00",
+   "temperature": 4.8,
+   "apparentTemperature": 5,
+   "precipitationProbability": 100,
+   "relativeHumidity": 99,
+   "windSpeed": 0,
+   "uvIndex": 6,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T07:00",
+   "temperature": 43.7,
+   "apparentTemperature": 41.4,
+   "precipitationProbability": 57,
+   "relativeHumidity": 82,
+   "windSpeed": 21,
+   "uvIndex": 7.5,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-03T08:00",
+   "temperature": 16.6,
+   "apparentTemperature": 17.6,
+   "precipitationProbability": 10,
+   "relativeHumidity": 79,
+   "windSpeed": 9.4,
+   "uvIndex": 1.3,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-03T09:00",
+   "temperature": 9.4,
+   "apparentTemperature": 9.9,
+   "precipitationProbability": 20,
+   "relativeHumidity": 99,
+   "windSpeed": 10,
+   "uvIndex": 1.5,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T10:00",
+   "temperature": 20.8,
+   "apparentTemperature": 19.2,
+   "precipitationProbability": 40,
+   "relativeHumidity": 68,
+   "windSpeed": 45.5,
+   "uvIndex": 0.6,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-03T11:00",
+   "temperature": -13.5,
+   "apparentTemperature": -12,
+   "precipitationProbability": 51,
+   "relativeHumidity": 61,
+   "windSpeed": 25.1,
+   "uvIndex": 8,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-03T12:00",
+   "temperature": 6.4,
+   "apparentTemperature": 4.9,
+   "precipitationProbability": 1,
+   "relativeHumidity": 60,
+   "windSpeed": 10,
+   "uvIndex": 6,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-03T13:00",
+   "temperature": -10.1,
+   "apparentTemperature": -7.3,
+   "precipitationProbability": 38,
+   "relativeHumidity": 76,
+   "windSpeed": 12.5,
+   "uvIndex": 4.5,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-03T14:00",
+   "temperature": 14.3,
+   "apparentTemperature": 11.9,
+   "precipitationProbability": 82,
+   "relativeHumidity": 31,
+   "windSpeed": 18.7,
+   "uvIndex": 5.8,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-03T15:00",
+   "temperature": 28.4,
+   "apparentTemperature": 30.8,
+   "precipitationProbability": 92,
+   "relativeHumidity": 94,
+   "windSpeed": 43.2,
+   "uvIndex": 0.7,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T16:00",
+   "temperature": 6.5,
+   "apparentTemperature": 5,
+   "precipitationProbability": 49,
+   "relativeHumidity": 60,
+   "windSpeed": 15.1,
+   "uvIndex": 8,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-03T17:00",
+   "temperature": -6.1,
+   "apparentTemperature": -8.1,
+   "precipitationProbability": 10,
+   "relativeHumidity": 67,
+   "windSpeed": 2.6,
+   "uvIndex": 2.7,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T18:00",
+   "temperature": 2.2,
+   "apparentTemperature": 2.4,
+   "precipitationProbability": 49,
+   "relativeHumidity": 67,
+   "windSpeed": 49.2,
+   "uvIndex": 2.6,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-03T19:00",
+   "temperature": 3.8,
+   "apparentTemperature": 6.7,
+   "precipitationProbability": 3,
+   "relativeHumidity": 32,
+   "windSpeed": 21.2,
+   "uvIndex": 10.8,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-03T20:00",
+   "temperature": -10.2,
+   "apparentTemperature": -11.2,
+   "precipitationProbability": 57,
+   "relativeHumidity": 75,
+   "windSpeed": 11.8,
+   "uvIndex": 10.2,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T21:00",
+   "temperature": 6.5,
+   "apparentTemperature": 5.3,
+   "precipitationProbability": 3,
+   "relativeHumidity": 77,
+   "windSpeed": 13.9,
+   "uvIndex": 4.1,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-03T22:00",
+   "temperature": 22.1,
+   "apparentTemperature": 20.1,
+   "precipitationProbability": 0,
+   "relativeHumidity": 10,
+   "windSpeed": 0,
+   "uvIndex": 5.95,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-03T23:00",
+   "temperature": -6.9,
+   "apparentTemperature": -4.7,
+   "precipitationProbability": 25,
+   "relativeHumidity": 71,
+   "windSpeed": 17.5,
+   "uvIndex": 10.7,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-04T00:00",
+   "temperature": 3.3,
+   "apparentTemperature": 0.4,
+   "precipitationProbability": 70,
+   "relativeHumidity": 80,
+   "windSpeed": 34.1,
+   "uvIndex": 8.9,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-04T01:00",
+   "temperature": 14.4,
+   "apparentTemperature": 17.3,
+   "precipitationProbability": 71,
+   "relativeHumidity": 97,
+   "windSpeed": 27.2,
+   "uvIndex": 4.5,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-04T02:00",
+   "temperature": -3.1,
+   "apparentTemperature": -3.3,
+   "precipitationProbability": 14,
+   "relativeHumidity": 80,
+   "windSpeed": 14,
+   "uvIndex": 1.6,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-04T03:00",
+   "temperature": 35.3,
+   "apparentTemperature": 35.4,
+   "precipitationProbability": 19,
+   "relativeHumidity": 46,
+   "windSpeed": 16.2,
+   "uvIndex": 5,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-04T04:00",
+   "temperature": 27,
+   "apparentTemperature": 24,
+   "precipitationProbability": 100,
+   "relativeHumidity": 60,
+   "windSpeed": 15,
+   "uvIndex": 6,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-04T05:00",
+   "temperature": -3.3,
+   "apparentTemperature": -3.8,
+   "precipitationProbability": 17,
+   "relativeHumidity": 73,
+   "windSpeed": 13.8,
+   "uvIndex": 10,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-04T06:00",
+   "temperature": 24.3,
+   "apparentTemperature": 24.1,
+   "precipitationProbability": 0,
+   "relativeHumidity": 10,
+   "windSpeed": 9.9,
+   "uvIndex": 8,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-04T07:00",
+   "temperature": 10,
+   "apparentTemperature": 12.6,
+   "precipitationProbability": 6,
+   "relativeHumidity": 72,
+   "windSpeed": 10.9,
+   "uvIndex": 6.9,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-04T08:00",
+   "temperature": 6.6,
+   "apparentTemperature": 6.7,
+   "precipitationProbability": 84,
+   "relativeHumidity": 79,
+   "windSpeed": 17.7,
+   "uvIndex": 6.8,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-04T09:00",
+   "temperature": 38.4,
+   "apparentTemperature": 41,
+   "precipitationProbability": 21,
+   "relativeHumidity": 99,
+   "windSpeed": 10,
+   "uvIndex": 1.5,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-04T10:00",
+   "temperature": -4,
+   "apparentTemperature": -2.5,
+   "precipitationProbability": 21,
+   "relativeHumidity": 60,
+   "windSpeed": 15,
+   "uvIndex": 8,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-04T11:00",
+   "temperature": -1.1,
+   "apparentTemperature": -3.4,
+   "precipitationProbability": 55,
+   "relativeHumidity": 71,
+   "windSpeed": 7.6,
+   "uvIndex": 0.2,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-04T12:00",
+   "temperature": 7.1,
+   "apparentTemperature": 10,
+   "precipitationProbability": 100,
+   "relativeHumidity": 100,
+   "windSpeed": 15,
+   "uvIndex": 8,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-04T13:00",
+   "temperature": 9.1,
+   "apparentTemperature": 11.8,
+   "precipitationProbability": 88,
+   "relativeHumidity": 98,
+   "windSpeed": 16,
+   "uvIndex": 2.3,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-04T14:00",
+   "temperature": 2.4,
+   "apparentTemperature": 4.2,
+   "precipitationProbability": 81,
+   "relativeHumidity": 48,
+   "windSpeed": 42.4,
+   "uvIndex": 10.6,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-04T15:00",
+   "temperature": 0.1,
+   "apparentTemperature": 2.8,
+   "precipitationProbability": 20,
+   "relativeHumidity": 88,
+   "windSpeed": 31.1,
+   "uvIndex": 2.3,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-04T16:00",
+   "temperature": 19.8,
+   "apparentTemperature": 22,
+   "precipitationProbability": 87,
+   "relativeHumidity": 53,
+   "windSpeed": 32,
+   "uvIndex": 9.9,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-04T17:00",
+   "temperature": -1.3,
+   "apparentTemperature": -2.2,
+   "precipitationProbability": 36,
+   "relativeHumidity": 89,
+   "windSpeed": 1.3,
+   "uvIndex": 1.3,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-04T18:00",
+   "temperature": 4.8,
+   "apparentTemperature": 6.8,
+   "precipitationProbability": 88,
+   "relativeHumidity": 77,
+   "windSpeed": 47.3,
+   "uvIndex": 7.5,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-04T19:00",
+   "temperature": 37.7,
+   "apparentTemperature": 40.4,
+   "precipitationProbability": 80,
+   "relativeHumidity": 79,
+   "windSpeed": 48.7,
+   "uvIndex": 4.9,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-04T20:00",
+   "temperature": 21.1,
+   "apparentTemperature": 20.8,
+   "precipitationProbability": 64,
+   "relativeHumidity": 31,
+   "windSpeed": 47.3,
+   "uvIndex": 3.7,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-04T21:00",
+   "temperature": -12,
+   "apparentTemperature": -12,
+   "precipitationProbability": 49,
+   "relativeHumidity": 10,
+   "windSpeed": 25,
+   "uvIndex": 11.2,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-04T22:00",
+   "temperature": 10.1,
+   "apparentTemperature": 11.3,
+   "precipitationProbability": 98,
+   "relativeHumidity": 94,
+   "windSpeed": 42.6,
+   "uvIndex": 2.6,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-04T23:00",
+   "temperature": -1.1,
+   "apparentTemperature": 1.2,
+   "precipitationProbability": 34,
+   "relativeHumidity": 42,
+   "windSpeed": 22.6,
+   "uvIndex": 4.2,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-05T00:00",
+   "temperature": 23,
+   "apparentTemperature": 20.1,
+   "precipitationProbability": 51,
+   "relativeHumidity": 80,
+   "windSpeed": 9.9,
+   "uvIndex": 8,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-05T01:00",
+   "temperature": 35.7,
+   "apparentTemperature": 33.2,
+   "precipitationProbability": 5,
+   "relativeHumidity": 85,
+   "windSpeed": 43.2,
+   "uvIndex": 8,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-05T02:00",
+   "temperature": 17.5,
+   "apparentTemperature": 18.4,
+   "precipitationProbability": 30,
+   "relativeHumidity": 85,
+   "windSpeed": 49.4,
+   "uvIndex": 2.9,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-05T03:00",
+   "temperature": 22.4,
+   "apparentTemperature": 24,
+   "precipitationProbability": 1,
+   "relativeHumidity": 99,
+   "windSpeed": 40,
+   "uvIndex": 1.5,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-05T04:00",
+   "temperature": 21.9,
+   "apparentTemperature": 24,
+   "precipitationProbability": 50,
+   "relativeHumidity": 61,
+   "windSpeed": 9.9,
+   "uvIndex": 2,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-05T05:00",
+   "temperature": 35.1,
+   "apparentTemperature": 33.1,
+   "precipitationProbability": 80,
+   "relativeHumidity": 79,
+   "windSpeed": 9.5,
+   "uvIndex": 10.2,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-05T06:00",
+   "temperature": 16.5,
+   "apparentTemperature": 17.4,
+   "precipitationProbability": 42,
+   "relativeHumidity": 65,
+   "windSpeed": 12.5,
+   "uvIndex": 1.7,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-05T07:00",
+   "temperature": -13,
+   "apparentTemperature": -12,
+   "precipitationProbability": 20,
+   "relativeHumidity": 10,
+   "windSpeed": 15,
+   "uvIndex": 5.95,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-05T08:00",
+   "temperature": 7.6,
+   "apparentTemperature": 9.9,
+   "precipitationProbability": 21,
+   "relativeHumidity": 100,
+   "windSpeed": 0,
+   "uvIndex": 1.5,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-05T09:00",
+   "temperature": 31.9,
+   "apparentTemperature": 30,
+   "precipitationProbability": 51,
+   "relativeHumidity": 10,
+   "windSpeed": 25.1,
+   "uvIndex": 8,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-05T10:00",
+   "temperature": -1,
+   "apparentTemperature": -0.3,
+   "precipitationProbability": 100,
+   "relativeHumidity": 37,
+   "windSpeed": 14.7,
+   "uvIndex": 11,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-05T11:00",
+   "temperature": 40.6,
+   "apparentTemperature": 41,
+   "precipitationProbability": 21,
+   "relativeHumidity": 80,
+   "windSpeed": 25.1,
+   "uvIndex": 10,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-05T12:00",
+   "temperature": 5.8,
+   "apparentTemperature": 4.9,
+   "precipitationProbability": 20,
+   "relativeHumidity": 60,
+   "windSpeed": 39.9,
+   "uvIndex": 6,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-05T13:00",
+   "temperature": -11.3,
+   "apparentTemperature": -10,
+   "precipitationProbability": 1,
+   "relativeHumidity": 99,
+   "windSpeed": 10,
+   "uvIndex": 0,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-05T14:00",
+   "temperature": 15.7,
+   "apparentTemperature": 13.9,
+   "precipitationProbability": 53,
+   "relativeHumidity": 40,
+   "windSpeed": 27.1,
+   "uvIndex": 3.7,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-05T15:00",
+   "temperature": -2.5,
+   "apparentTemperature": -2.5,
+   "precipitationProbability": 100,
+   "relativeHumidity": 61,
+   "windSpeed": 15,
+   "uvIndex": 11.2,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-05T16:00",
+   "temperature": 39.6,
+   "apparentTemperature": 38.9,
+   "precipitationProbability": 19,
+   "relativeHumidity": 84,
+   "windSpeed": 41.1,
+   "uvIndex": 1.5,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-05T17:00",
+   "temperature": 25.1,
+   "apparentTemperature": 24.7,
+   "precipitationProbability": 54,
+   "relativeHumidity": 93,
+   "windSpeed": 46.6,
+   "uvIndex": 8.6,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-05T18:00",
+   "temperature": -13.3,
+   "apparentTemperature": -12,
+   "precipitationProbability": 20,
+   "relativeHumidity": 10,
+   "windSpeed": 25.1,
+   "uvIndex": 6,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-05T19:00",
+   "temperature": -2.9,
+   "apparentTemperature": -2.4,
+   "precipitationProbability": 64,
+   "relativeHumidity": 72,
+   "windSpeed": 17.1,
+   "uvIndex": 4.4,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-05T20:00",
+   "temperature": -2,
+   "apparentTemperature": -1,
+   "precipitationProbability": 45,
+   "relativeHumidity": 56,
+   "windSpeed": 30.7,
+   "uvIndex": 0.2,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-05T21:00",
+   "temperature": 14.6,
+   "apparentTemperature": 17,
+   "precipitationProbability": 67,
+   "relativeHumidity": 50,
+   "windSpeed": 30.1,
+   "uvIndex": 1.9,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-05T22:00",
+   "temperature": 29.1,
+   "apparentTemperature": 29,
+   "precipitationProbability": 93,
+   "relativeHumidity": 98,
+   "windSpeed": 10.4,
+   "uvIndex": 3.4,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-05T23:00",
+   "temperature": 29.5,
+   "apparentTemperature": 30.1,
+   "precipitationProbability": 21,
+   "relativeHumidity": 10,
+   "windSpeed": 9.9,
+   "uvIndex": 2.5,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-06T00:00",
+   "temperature": 16.3,
+   "apparentTemperature": 17.2,
+   "precipitationProbability": 52,
+   "relativeHumidity": 31,
+   "windSpeed": 33.5,
+   "uvIndex": 4.8,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-06T01:00",
+   "temperature": 20.1,
+   "apparentTemperature": 20.8,
+   "precipitationProbability": 32,
+   "relativeHumidity": 94,
+   "windSpeed": 38.6,
+   "uvIndex": 1.6,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-06T02:00",
+   "temperature": 42.3,
+   "apparentTemperature": 40,
+   "precipitationProbability": 0,
+   "relativeHumidity": 99,
+   "windSpeed": 15.1,
+   "uvIndex": 10,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-06T03:00",
+   "temperature": 37.3,
+   "apparentTemperature": 34.5,
+   "precipitationProbability": 1,
+   "relativeHumidity": 60,
+   "windSpeed": 10,
+   "uvIndex": 10,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-06T04:00",
+   "temperature": 3.3,
+   "apparentTemperature": 4.9,
+   "precipitationProbability": 20,
+   "relativeHumidity": 10,
+   "windSpeed": 15.1,
+   "uvIndex": 2.5,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-06T05:00",
+   "temperature": 19.6,
+   "apparentTemperature": 18.9,
+   "precipitationProbability": 61,
+   "relativeHumidity": 82,
+   "windSpeed": 31.6,
+   "uvIndex": 1.5,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-06T06:00",
+   "temperature": 3.4,
+   "apparentTemperature": 5,
+   "precipitationProbability": 50,
+   "relativeHumidity": 61,
+   "windSpeed": 40,
+   "uvIndex": 2.5,
+   "weatherCode": 61
+  },
+  {
+   "time": "2026-10-06T07:00",
+   "temperature": 6.5,
+   "apparentTemperature": 3.6,
+   "precipitationProbability": 53,
+   "relativeHumidity": 68,
+   "windSpeed": 45.1,
+   "uvIndex": 2.7,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-06T08:00",
+   "temperature": 20.2,
+   "apparentTemperature": 20.1,
+   "precipitationProbability": 21,
+   "relativeHumidity": 99,
+   "windSpeed": 0,
+   "uvIndex": 2.5,
+   "weatherCode": 2
+  },
+  {
+   "time": "2026-10-06T09:00",
+   "temperature": -2.1,
+   "apparentTemperature": 0.2,
+   "precipitationProbability": 45,
+   "relativeHumidity": 38,
+   "windSpeed": 36.8,
+   "uvIndex": 7.8,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-06T10:00",
+   "temperature": 36.4,
+   "apparentTemperature": 37.6,
+   "precipitationProbability": 19,
+   "relativeHumidity": 42,
+   "windSpeed": 37.2,
+   "uvIndex": 3.5,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-06T11:00",
+   "temperature": 22.6,
+   "apparentTemperature": 20,
+   "precipitationProbability": 50,
+   "relativeHumidity": 100,
+   "windSpeed": 10,
+   "uvIndex": 1.5,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-06T12:00",
+   "temperature": 2.5,
+   "apparentTemperature": 4.9,
+   "precipitationProbability": 0,
+   "relativeHumidity": 100,
+   "windSpeed": 9.9,
+   "uvIndex": 0,
+   "weatherCode": 45
+  },
+  {
+   "time": "2026-10-06T13:00",
+   "temperature": 11,
+   "apparentTemperature": 10,
+   "precipitationProbability": 20,
+   "relativeHumidity": 10,
+   "windSpeed": 10,
+   "uvIndex": 1.5,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-06T14:00",
+   "temperature": 24.6,
+   "apparentTemperature": 22.5,
+   "precipitationProbability": 47,
+   "relativeHumidity": 53,
+   "windSpeed": 43.8,
+   "uvIndex": 7.6,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-06T15:00",
+   "temperature": 11.4,
+   "apparentTemperature": 11.2,
+   "precipitationProbability": 86,
+   "relativeHumidity": 35,
+   "windSpeed": 40.7,
+   "uvIndex": 6.5,
+   "weatherCode": 3
+  },
+  {
+   "time": "2026-10-06T16:00",
+   "temperature": 12.9,
+   "apparentTemperature": 14.5,
+   "precipitationProbability": 80,
+   "relativeHumidity": 76,
+   "windSpeed": 15.3,
+   "uvIndex": 8.8,
+   "weatherCode": 0
+  },
+  {
+   "time": "2026-10-06T17:00",
+   "temperature": -2.4,
+   "apparentTemperature": 0,
+   "precipitationProbability": 1,
+   "relativeHumidity": 100,
+   "windSpeed": 39.9,
+   "uvIndex": 11.2,
+   "weatherCode": 80
+  },
+  {
+   "time": "2026-10-06T18:00",
+   "temperature": 1.8,
+   "apparentTemperature": 3.9,
+   "precipitationProbability": 47,
+   "relativeHumidity": 71,
+   "windSpeed": 10.4,
+   "uvIndex": 2,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-06T19:00",
+   "temperature": 19.3,
+   "apparentTemperature": 17.1,
+   "precipitationProbability": 54,
+   "relativeHumidity": 38,
+   "windSpeed": 28,
+   "uvIndex": 5.7,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-06T20:00",
+   "temperature": 21.2,
+   "apparentTemperature": 18.3,
+   "precipitationProbability": 6,
+   "relativeHumidity": 92,
+   "windSpeed": 7,
+   "uvIndex": 0.7,
+   "weatherCode": 95
+  },
+  {
+   "time": "2026-10-06T21:00",
+   "temperature": 29.9,
+   "apparentTemperature": 30.4,
+   "precipitationProbability": 69,
+   "relativeHumidity": 81,
+   "windSpeed": 39.3,
+   "uvIndex": 4.2,
+   "weatherCode": 1
+  },
+  {
+   "time": "2026-10-06T22:00",
+   "temperature": 37.8,
+   "apparentTemperature": 36.4,
+   "precipitationProbability": 81,
+   "relativeHumidity": 100,
+   "windSpeed": 11.4,
+   "uvIndex": 0.7,
+   "weatherCode": 51
+  },
+  {
+   "time": "2026-10-06T23:00",
+   "temperature": 26.3,
+   "apparentTemperature": 27.1,
+   "precipitationProbability": 84,
+   "relativeHumidity": 34,
+   "windSpeed": 41.9,
+   "uvIndex": 1.8,
+   "weatherCode": 61
+  }
+ ],
+ "nows": [
+  "2026-09-30T00:59",
+  "2026-09-30T07:59",
+  "2026-09-30T14:00",
+  "2026-09-30T21:01",
+  "2026-10-01T04:01",
+  "2026-10-01T11:59",
+  "2026-10-01T18:30",
+  "2026-10-02T01:30",
+  "2026-10-02T08:01",
+  "2026-10-02T15:59",
+  "2026-10-02T22:59",
+  "2026-10-03T05:01",
+  "2026-10-03T12:30",
+  "2026-10-03T19:01",
+  "2026-10-04T02:01",
+  "2026-10-04T09:01",
+  "2026-10-04T16:59",
+  "2026-10-04T23:01",
+  "2026-10-05T06:30",
+  "2026-10-05T13:30",
+  "2026-10-05T20:59",
+  "2026-10-06T03:00",
+  "2026-10-06T10:30"
+ ]
+}
